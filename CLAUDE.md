@@ -122,7 +122,7 @@ The blog uses:
 
 ### Releases
 
-Release notes are written once, in the app (`../app/src/hooks/useChangelog/changelog.tsx`). The process doc is `ops/how-to/release-notes.md`.
+Release notes are written once, in the app (`../app/src/hooks/useChangelog/changelog.tsx`). The process doc is `ops/docs/how-to/release-notes.md`.
 
 - `yarn releases:sync` (`scripts/sync-releases.mts`, run by Node's built-in type stripping) transpiles that file with TypeScript 7's `tsc` CLI (TS 7 has no in-process transpile API), validates it, and writes **`data/releases.json`**. It is generated, so never edit it by hand: change the app and re-sync. The sync fails on unknown fields, bad dates, unknown change types, and releases that disappear (pass `--allow-removed` after adding redirects).
 - Optional editorial overlays live in **`releases/<slug>.md`**, never touched by the sync. Keys: `title`, `description`, `images: [{ src, alt, caption? }]` (under `public/images/releases/`, png/jpg/webp), `og_image`, `blog_post`. The markdown body is a longer story. Overlays are validated at build time and fail loudly.

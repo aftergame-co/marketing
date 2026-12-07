@@ -1,5 +1,12 @@
 import { buildRssFeed, escapeHtml, rssResponse } from '@/utils/feed'
-import { getChangeLabels, getReleases, releaseDescription, releasePageTitle, renderRelease } from '@/utils/releases'
+import {
+  PLAN_NAMES,
+  getChangeLabels,
+  getReleases,
+  releaseDescription,
+  releasePageTitle,
+  renderRelease,
+} from '@/utils/releases'
 import { SITE_URL } from '@/utils/site'
 
 // Pre-rendered to out/releases/feed.xml for `output: 'export'`
@@ -29,7 +36,8 @@ export async function GET() {
               `<h3>${escapeHtml(section.title)}</h3>`,
               '<ul>',
               ...section.changes.map(
-                (change) => `<li><strong>${escapeHtml(labels[change.type])}:</strong> ${escapeHtml(change.text)}</li>`,
+                (change) =>
+                  `<li><strong>${escapeHtml(labels[change.type])}${change.plan ? ` (${PLAN_NAMES[change.plan]})` : ''}:</strong> ${escapeHtml(change.text)}</li>`,
               ),
               '</ul>',
             ].join('\n'),

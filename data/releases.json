@@ -7,6 +7,196 @@
   },
   "releases": [
     {
+      "slug": "v3-6-build-184",
+      "version": "3.6",
+      "build": 184,
+      "date": "2026-12-07",
+      "major": false,
+      "blurb": "You can now build your own forms to ask event registration questions and to run Play to Win competitions. You can also buy tickets without an account, restore an event you cancelled, and tables can no longer be double-booked.",
+      "sections": [
+        {
+          "title": "Competitions",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "Groups can now build their own forms, with text, email, multi-choice, linear scale and player questions. Drag questions into order and preview the form before saving.",
+              "plan": "star"
+            },
+            {
+              "type": "feature",
+              "text": "Event hosts can now create, edit and delete Play to Win competitions from Competitions in the event's menu. Pick the games, the entry form, when entries open and when the prize draw happens.",
+              "plan": "star"
+            },
+            {
+              "type": "feature",
+              "text": "Copy an event's competitions to its future repeat events with \"Copy to future events\".",
+              "plan": "star"
+            },
+            {
+              "type": "improvement",
+              "text": "Scanning a game now shows the competition you can enter, with the next ones under \"Coming up\"."
+            },
+            {
+              "type": "improvement",
+              "text": "Winners' notifications now include your prize collection instructions."
+            },
+            {
+              "type": "improvement",
+              "text": "Competition entry and winner spreadsheets no longer include people's account emails: add an email question to the competition's form to collect them. Columns have clearer names, and entry times are in the event's time zone."
+            },
+            {
+              "type": "fix",
+              "text": "Play to Win competitions no longer accept entries before entries open or after the prize draw."
+            },
+            {
+              "type": "fix",
+              "text": "A competition's entries file no longer loses a question's column when the first entry didn't answer it."
+            },
+            {
+              "type": "fix",
+              "text": "\"Copy to future events\" no longer copies a competition whose game list was deleted."
+            }
+          ]
+        },
+        {
+          "title": "Tickets",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "You can now buy tickets without an Aftergame account! Enter your name and email, in the app, on the website or on an embedded event page, and your tickets arrive by email. Sign up later with the same email and they come with you."
+            },
+            {
+              "type": "feature",
+              "text": "Ask registration questions when people get tickets: pick the form on the event's ticket screen. Answers can be changed in My tickets until the event starts.",
+              "plan": "star"
+            },
+            {
+              "type": "feature",
+              "text": "Copy an event's tickets and their settings to its future repeat events with \"Copy to future events\"."
+            },
+            {
+              "type": "improvement",
+              "text": "The attendee list you can download now gives each guest a row of their own, with their answers. It no longer includes email addresses: add an email question to your form to collect them."
+            },
+            {
+              "type": "improvement",
+              "text": "When someone gives you tickets, the notification takes you straight to them."
+            },
+            {
+              "type": "improvement",
+              "text": "With \"Require assignments\" on, a person holding a weekend pass and a day pass now takes one place, not two."
+            },
+            {
+              "type": "fix",
+              "text": "Cancelling a payment on the website now gives your places back straight away."
+            },
+            {
+              "type": "fix",
+              "text": "Switching a repeating event to Aftergame tickets no longer stops invites and plus-ones on later events that already sold tickets."
+            }
+          ]
+        },
+        {
+          "title": "Venues, rooms & tables",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "Two events or games can no longer reserve the same table at the same time, and tables already taken are greyed out when you pick one. Hosts can allow it for a table by turning off \"Prevent clashes\".",
+              "plan": "star"
+            },
+            {
+              "type": "feature",
+              "text": "You can now set a capacity on rooms and tables. Picking one for a new event sets its attendee limit, and you're told when a limit is higher than the capacity.",
+              "plan": "star"
+            },
+            {
+              "type": "feature",
+              "text": "Drag the rooms at your event's venue, and the tables in each room, into the order players see them.",
+              "plan": "star"
+            },
+            {
+              "type": "improvement",
+              "text": "The Venue page now lists every room. Tap one to see its floor plan and what's happening there."
+            },
+            {
+              "type": "improvement",
+              "text": "Events and games at a convention now lead with their room, table and how to find them, with the floor plan a tap away."
+            },
+            {
+              "type": "improvement",
+              "text": "In the events export, the capacity column is now called attendee_limit."
+            },
+            {
+              "type": "fix",
+              "text": "Events copied to later events in a repeat now go to the room and table with the same name there."
+            },
+            {
+              "type": "fix",
+              "text": "Copying rooms to later events in a repeat no longer takes their events off their rooms and tables."
+            }
+          ]
+        },
+        {
+          "title": "Events & groups",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "Cancelled an event by mistake? You can now restore it from the menu on its cancelled banner, or tap Undo straight after cancelling. Its games come back with it."
+            },
+            {
+              "type": "feature",
+              "text": "Every group now shows its owner at the top of its members, and the owner can hand the group to another admin. If an owner deletes their account, the group passes to its longest-serving admin."
+            },
+            {
+              "type": "fix",
+              "text": "After cancelling an event, its games show as cancelled straight away."
+            },
+            {
+              "type": "fix",
+              "text": "Only someone who runs every event in a repeating series can change its repeat schedule, end it or cancel it, and anyone else is now told why."
+            },
+            {
+              "type": "fix",
+              "text": "Removing a friend or connecting a guest no longer loses their group roles, host roles or wins."
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "changes": [
+            {
+              "type": "fix",
+              "text": "You can now enter $0 as the price you paid for a game copy, and clear a price you entered."
+            },
+            {
+              "type": "fix",
+              "text": "Adding a game to a group's or event's library no longer depends on your own collection, and Add another copy puts the new copy in that library."
+            },
+            {
+              "type": "fix",
+              "text": "When a change to your collection can't be saved, the app now says why instead of saying it worked."
+            },
+            {
+              "type": "fix",
+              "text": "Muted chats, polls and event access now update when their time passes while the app is open."
+            },
+            {
+              "type": "fix",
+              "text": "Tapping an email address now copies it when no email app can open it."
+            },
+            {
+              "type": "fix",
+              "text": "On the mobile web app, Safari no longer zooms in on text fields or pushes the header off screen."
+            },
+            {
+              "type": "fix",
+              "text": "\"Use my location\" now works on browsers where it always failed before."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "v3-5-build-182",
       "version": "3.5",
       "build": 182,
@@ -786,7 +976,8 @@
           "changes": [
             {
               "type": "feature",
-              "text": "[Aftergame Plus] You can now set up your account to automatically pull collection updates and/or play logs from BGG."
+              "text": "You can now set up your account to automatically pull collection updates and/or play logs from BGG.",
+              "plan": "plus"
             },
             {
               "type": "feature",
@@ -798,11 +989,13 @@
             },
             {
               "type": "feature",
-              "text": "[Aftergame Star] You can now attach your subscription to a group, giving all group admins access to premium features."
+              "text": "You can now attach your subscription to a group, giving all group admins access to premium features.",
+              "plan": "star"
             },
             {
               "type": "feature",
-              "text": "[Aftergame Star] We have increased the included attendee limit to 200, and for events using Aftergame to sell tickets, there are no longer any limits!"
+              "text": "We have increased the included attendee limit to 200, and for events using Aftergame to sell tickets, there are no longer any limits!",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -838,7 +1031,8 @@
             },
             {
               "type": "feature",
-              "text": "[Aftergame Star] You can now embed ticket purchasing directly into your website, allowing customers to buy tickets from your site."
+              "text": "You can now embed ticket purchasing directly into your website, allowing customers to buy tickets from your site.",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -1334,7 +1528,8 @@
           "changes": [
             {
               "type": "feature",
-              "text": "[Aftergame+] A new \"Venue\" section has been added to the manage events area for managing rooms and tables."
+              "text": "A new \"Venue\" section has been added to the manage events area for managing rooms and tables.",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -1370,7 +1565,8 @@
             },
             {
               "type": "feature",
-              "text": "[Aftergame+] You can now filter the group games stats by location(s) and by game list(s)"
+              "text": "You can now filter the group games stats by location(s) and by game list(s)",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -1805,11 +2001,13 @@
           "changes": [
             {
               "type": "feature",
-              "text": "[Aftergame+] Group admins and event hosts can now manage their Game library lending through Aftergame. Handles QR code checkout as well as manual entry."
+              "text": "Group admins and event hosts can now manage their Game library lending through Aftergame. Handles QR code checkout as well as manual entry.",
+              "plan": "star"
             },
             {
               "type": "feature",
-              "text": "[Aftergame+] Event hosts can now set the role of attendees to be \"Volunteer\", which gives them permission to manage event check-in and game library lending."
+              "text": "Event hosts can now set the role of attendees to be \"Volunteer\", which gives them permission to manage event check-in and game library lending.",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -2594,7 +2792,8 @@
           "changes": [
             {
               "type": "feature",
-              "text": "[Aftergame+] Event hosts can now check-in attendees, marking them present or absent. This can be done both by scanning QR codes or manually in the list of attendees."
+              "text": "Event hosts can now check-in attendees, marking them present or absent. This can be done both by scanning QR codes or manually in the list of attendees.",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -4200,7 +4399,8 @@
             },
             {
               "type": "feature",
-              "text": "[Aftergame+] Group admins can now edit their group URL. This gives you a better URL to share."
+              "text": "Group admins can now edit their group URL. This gives you a better URL to share.",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -5368,7 +5568,8 @@
           "changes": [
             {
               "type": "feature",
-              "text": "[Aftergame+] Copy and paste no longer, you can now create events which repeat daily, weekly, fortnightly, or monthly."
+              "text": "Copy and paste no longer, you can now create events which repeat daily, weekly, fortnightly, or monthly.",
+              "plan": "star"
             },
             {
               "type": "feature",
@@ -5436,7 +5637,8 @@
             },
             {
               "type": "feature",
-              "text": "[Aftergame+] You are now able to add a Games library to an event for guests to browse."
+              "text": "You are now able to add a Games library to an event for guests to browse.",
+              "plan": "star"
             },
             {
               "type": "feature",

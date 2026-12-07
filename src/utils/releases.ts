@@ -12,9 +12,13 @@ import { type ClassMap, type MarkdownOptions, markdownToHtml, markdownToText } f
 import { DEFAULT_OG_IMAGE, FEEDS, SITE_URL, pageAlternates } from '@/utils/site'
 
 export type ChangeType = 'feature' | 'improvement' | 'fix'
-export type Change = { type: ChangeType; text: string }
+export type PremiumPlan = 'plus' | 'star'
+// `plan` marks a change that needs that premium plan
+export type Change = { type: ChangeType; text: string; plan?: PremiumPlan }
 export type ReleaseSection = { title: string; changes: Change[] }
 export type ChangeLabels = Record<ChangeType, string>
+
+export const PLAN_NAMES: Record<PremiumPlan, string> = { plus: 'Aftergame Plus', star: 'Aftergame Star' }
 
 // One release in data/releases.json (written by scripts/sync-releases.ts)
 type ReleaseData = {

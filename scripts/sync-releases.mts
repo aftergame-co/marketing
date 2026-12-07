@@ -30,6 +30,8 @@ const ALLOW_REMOVED = args.has('--allow-removed')
 
 // Change types the site has pill colours for (src/styles/tailwind.css, ReleaseEntry)
 const SITE_TYPES = ['feature', 'improvement', 'fix']
+// Premium plans the site has pill icons for (PLAN_ICONS in ReleaseEntry)
+const SITE_PLANS = ['plus', 'star']
 // Entry keys in the app's ChangeLog type; anything new must be mapped below or listed here
 const KNOWN_KEYS = new Set(['version', 'buildNumber', 'date', 'isMajorRelease', 'skipHomeBanner', 'blurb', 'sections'])
 const APP_DATE = 'MMMM d, yyyy'
@@ -82,7 +84,7 @@ type AppEntry = {
   isMajorRelease?: boolean
   skipHomeBanner?: boolean
   blurb?: string
-  sections: { title: string; changes: { type: string; text: string }[] }[]
+  sections: { title: string; changes: { type: string; text: string; plan?: string }[] }[]
 }
 
 type AppChangelog = {
@@ -153,6 +155,8 @@ for (const [index, entry] of ChangelogList.entries()) {
     for (const change of section?.changes ?? []) {
       if (!(change?.type in ChangeTypeLabels)) err(`unknown change type "${change?.type}" in "${section.title}"`)
       if (!change?.text?.trim()) err(`empty change in "${section.title}"`)
+      if (change?.plan !== undefined && !SITE_PLANS.includes(change.plan))
+        err(`unknown plan "${change.plan}" in "${section.title}" (add its icon to ReleaseEntry)`)
     }
   }
 
@@ -190,6 +194,7 @@ const releases = ChangelogList.map((entry) => ({
     changes: section.changes.map((change) => ({
       type: change.type,
       text: change.text.trim(),
+      ...(change.plan && { plan: change.plan }),
     })),
   })),
 }))

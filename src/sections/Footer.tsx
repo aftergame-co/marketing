@@ -14,10 +14,10 @@ export function Footer() {
           <div className="col-span-4 md:col-span-8 lg:col-span-4">
             <div className="flex justify-start">
               <Link href="/" aria-label="Home" className="mt-1 -ml-2 overflow-hidden">
-                <Logo className="-my-1 h-[72px] w-auto" />
+                <Logo className="-my-1 h-18 w-auto" />
               </Link>
             </div>
-            <div className="mt-4 ml-[59px] flex gap-0.5 pl-px">
+            <div className="mt-4 ml-14.75 flex gap-0.5 pl-px">
               <Link
                 href="https://www.facebook.com/AftergameApp"
                 target="_blank"
@@ -30,7 +30,7 @@ export function Footer() {
                 href="https://www.linkedin.com/company/aftergame-co"
                 target="_blank"
                 aria-label="LinkedIn"
-                className="flex h-8 w-8 self-center rounded-lg p-[7px] align-middle text-gray-500 hover:bg-gray-200 hover:text-linkedin-blue"
+                className="flex h-8 w-8 self-center rounded-lg p-1.75 align-middle text-gray-500 hover:bg-gray-200 hover:text-linkedin-blue"
               >
                 <LinkedInLogo />
               </Link>
@@ -38,7 +38,7 @@ export function Footer() {
                 href="https://discord.gg/XMYxvJ3ge2"
                 target="_blank"
                 aria-label="Discord"
-                className="flex h-8 w-8 self-center rounded-lg p-[5px] align-middle text-gray-500 hover:bg-gray-200 hover:text-discord-blurple"
+                className="flex h-8 w-8 self-center rounded-lg p-1.25 align-middle text-gray-500 hover:bg-gray-200 hover:text-discord-blurple"
               >
                 <DiscordLogo />
               </Link>

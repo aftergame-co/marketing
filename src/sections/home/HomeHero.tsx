@@ -124,7 +124,7 @@ export function HomeHero({ className }: { className?: string }) {
             <div className="-mx-4 mask-[linear-gradient(to_bottom,white_60%,transparent)] px-2 sm:mx-0 lg:absolute lg:-inset-x-40 lg:top-0 lg:-bottom-20 lg:h-auto lg:px-0 lg:pt-20 lg:pb-20 xl:-bottom-40">
               <Image
                 src="/images/home/home-hero.png"
-                alt="Events Schedule"
+                alt="Bermondsey Board Gamers' group page in the Aftergame app on a phone, and on the web on a laptop"
                 preload
                 width={900}
                 height={563}

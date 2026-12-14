@@ -171,8 +171,8 @@ export function ConventionsHero() {
               <ParallaxImage
                 src="/images/conventions/hero.png"
                 loading="eager"
-                alt="Events Schedule"
-                width={549}
+                alt="The London Games Weekender's full schedule in the Aftergame app, with a Learn to play session of Brass: Birmingham"
+                width={474}
                 height={900}
                 strength={120}
                 className="m-auto shrink-0"

@@ -105,7 +105,7 @@ function Screen1({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/conventions/screen-1.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="Planning a game of Sky Team at the London Games Weekender, in the Main Hall at Table 3"
             fill
             sizes="320px"
             className="pointer-events-none"
@@ -123,7 +123,7 @@ function Screen2({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/conventions/screen-2.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="The London Games Weekender's full schedule, showing the sessions friends are going to"
             fill
             sizes="320px"
           />
@@ -140,7 +140,7 @@ function Screen3({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/conventions/screen-3.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="A Cascadia demo at the London Games Weekender with two of its four seats taken, and a Claim seat button"
             fill
             sizes="320px"
           />
@@ -157,7 +157,7 @@ function Screen4({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/conventions/screen-4.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="Players talking in the Cascadia demo's discussion before it starts"
             fill
             sizes="320px"
           />

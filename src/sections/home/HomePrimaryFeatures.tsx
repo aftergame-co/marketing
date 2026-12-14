@@ -90,7 +90,7 @@ function GroupScreen({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/home/group.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="Bermondsey Board Gamers' group page in the Aftergame app, with its upcoming game nights"
             fill
             sizes="320px"
             className="pointer-events-none"
@@ -108,7 +108,7 @@ function ProfileScreen({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/home/profile.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="A player's profile in the Aftergame app, with their play history, collection and groups"
             fill
             sizes="320px"
           />
@@ -125,7 +125,7 @@ function PlayScreen({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/home/play.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="Logging a game of Root in the Aftergame app, with each player's faction, score and place"
             fill
             sizes="320px"
           />

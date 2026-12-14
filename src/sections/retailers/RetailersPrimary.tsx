@@ -53,7 +53,8 @@ const maxZIndex = 2147483647
 
 type BodyCustom = { isForwards: boolean; changeCount: number }
 
-type ScreenProps = { custom?: BodyCustom; animated?: boolean }
+// mobile: the phone carousel, whose caption covers the lower part of the screen
+type ScreenProps = { custom?: BodyCustom; animated?: boolean; mobile?: boolean }
 
 const bodyVariantBackwards = {
   opacity: 0,
@@ -85,14 +86,14 @@ const bodyAnimation = {
   },
 }
 
-function Screen1({ custom, animated = false }: ScreenProps) {
+function Screen1({ custom, animated = false, mobile = false }: ScreenProps) {
   return (
     <AppScreen className="relative w-full">
       <MotionAppScreenBody className="z-10 bg-transparent!" {...(animated ? { ...bodyAnimation, custom } : {})}>
         <div className="relative h-full">
           <Image
-            src="/images/retailers/screen-1.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            src={mobile ? '/images/retailers/screen-1-mobile.png' : '/images/retailers/screen-1.png'}
+            alt="Ticking Want to play on Dorfromantik to get notified of nearby games"
             fill
             sizes="320px"
             className="pointer-events-none"
@@ -103,14 +104,14 @@ function Screen1({ custom, animated = false }: ScreenProps) {
   )
 }
 
-function Screen2({ custom, animated = false }: ScreenProps) {
+function Screen2({ custom, animated = false, mobile = false }: ScreenProps) {
   return (
     <AppScreen className="w-full">
       <MotionAppScreenBody {...(animated ? { ...bodyAnimation, custom } : {})}>
         <div className="relative h-full">
           <Image
-            src="/images/retailers/screen-2.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            src={mobile ? '/images/retailers/screen-2-mobile.png' : '/images/retailers/screen-2.png'}
+            alt="Planning a game of Dorfromantik at The Rolling Meeple"
             fill
             sizes="320px"
           />
@@ -127,7 +128,7 @@ function Screen3({ custom, animated = false }: ScreenProps) {
         <div className="relative h-full">
           <Image
             src="/images/retailers/screen-3.png"
-            alt="A screenshot of the scoresheet interface for Aftergame"
+            alt="A notification that a new game of Dorfromantik is being planned nearby"
             fill
             sizes="320px"
           />
@@ -284,7 +285,7 @@ function FeaturesMobile() {
           >
             <div className="relative isolate overflow-hidden rounded-2xl bg-white/20 px-5 py-6">
               <PhoneFrame showHeader={false} className="relative mx-auto w-full max-w-91.5">
-                <feature.screen />
+                <feature.screen mobile />
               </PhoneFrame>
               <div className="absolute inset-x-0 bottom-0 border-t border-slate-200 bg-white p-6 sm:p-10">
                 <feature.selectedicon className="h-8 w-8" />

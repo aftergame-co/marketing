@@ -34,7 +34,7 @@ const reviews: ReviewData[] = [
   },
   {
     title: 'Great potential',
-    body: 'Atfergame is easily my preferred app for recording plays, scheduling games, and planning events. The developers are very responsive and eager to include improvements an developments when they can. I believe this app has the potential to keep growing and improving and will become even better over time.',
+    body: 'Aftergame is easily my preferred app for recording plays, scheduling games, and planning events. The developers are very responsive and eager to include improvements and developments when they can. I believe this app has the potential to keep growing and improving and will become even better over time.',
     author: 'Mitch',
     rating: 5,
   },
@@ -194,7 +194,7 @@ function ReviewColumn({
   return (
     <div
       ref={columnRef}
-      className={clsx('animate-marquee space-y-8 py-4', className)}
+      className={clsx('animate-marquee space-y-8 py-4 hover:[animation-play-state:paused]', className)}
       style={{ '--marquee-duration': duration } as CSSProperties}
     >
       {reviews.concat(reviews).map((review, reviewIndex) => (
@@ -218,29 +218,29 @@ function ReviewGrid() {
   return (
     <div
       ref={containerRef}
-      className="relative -mx-4 mt-16 grid h-196 max-h-[150vh] grid-cols-1 items-start gap-8 overflow-hidden px-4 sm:mt-20 md:grid-cols-2 lg:grid-cols-3"
-    >
-      {isInView && (
-        <>
-          <ReviewColumn
-            reviews={[...columns[0], ...columns[2].flat(), ...columns[1]]}
-            reviewClassName={(reviewIndex) =>
-              clsx(
-                reviewIndex >= columns[0].length + columns[2][0].length && 'md:hidden',
-                reviewIndex >= columns[0].length && 'lg:hidden',
-              )
-            }
-            msPerPixel={10}
-          />
-          <ReviewColumn
-            reviews={[...columns[1], ...columns[2][1]]}
-            className="hidden md:block"
-            reviewClassName={(reviewIndex) => reviewIndex >= columns[1].length && 'lg:hidden'}
-            msPerPixel={15}
-          />
-          <ReviewColumn reviews={columns[2].flat()} className="hidden lg:block" msPerPixel={10} />
-        </>
+      className={clsx(
+        'relative -mx-4 mt-16 grid h-196 max-h-[150vh] grid-cols-1 items-start gap-8 overflow-hidden px-4 sm:mt-20 md:grid-cols-2 lg:grid-cols-3',
+        // The reviews are in the HTML for search engines; they fade in and scroll once they come into view
+        !isInView && '[&_*]:[animation-play-state:paused]',
       )}
+    >
+      <ReviewColumn
+        reviews={[...columns[0], ...columns[2].flat(), ...columns[1]]}
+        reviewClassName={(reviewIndex) =>
+          clsx(
+            reviewIndex >= columns[0].length + columns[2][0].length && 'md:hidden',
+            reviewIndex >= columns[0].length && 'lg:hidden',
+          )
+        }
+        msPerPixel={10}
+      />
+      <ReviewColumn
+        reviews={[...columns[1], ...columns[2][1]]}
+        className="hidden md:block"
+        reviewClassName={(reviewIndex) => reviewIndex >= columns[1].length && 'lg:hidden'}
+        msPerPixel={15}
+      />
+      <ReviewColumn reviews={columns[2].flat()} className="hidden lg:block" msPerPixel={10} />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-linear-to-b from-gray-50" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-linear-to-t from-gray-50" />
     </div>

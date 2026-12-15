@@ -1,7 +1,6 @@
 import { CircleBackground } from '@/components/CircleBackground'
 import { Container } from '@/components/Container'
 import { Button } from '@/components/Button'
-import Link from 'next/link'
 
 export function RetailersContact() {
   return (
@@ -17,15 +16,13 @@ export function RetailersContact() {
             chat!
           </p>
           <div className="mt-8 flex justify-center align-middle">
-            <Link href="/contact/demo">
-              <Button
-                type="submit"
-                color="black"
-                className="bg-white px-6! py-3! text-lg! hover:bg-gray-100 hover:text-gg-blue active:bg-gray-100 active:text-gg-blue"
-              >
-                Book Demo
-              </Button>
-            </Link>
+            <Button
+              href="/contact/demo"
+              color="black"
+              className="bg-white px-6! py-3! text-lg! hover:bg-gray-100 hover:text-gg-blue active:bg-gray-100 active:text-gg-blue"
+            >
+              Book Demo
+            </Button>
           </div>
         </div>
       </Container>

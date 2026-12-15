@@ -4,7 +4,6 @@ import type { ComponentProps } from 'react'
 import Image from '@/components/Image'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
-import Link from 'next/link'
 import { SpeechBubble } from '@/components/SpeechBubble'
 import {
   UserGroupIcon,
@@ -125,18 +124,16 @@ export function PublishersHero() {
               See how our toolkit can transform your events and community strategy.
             </p>
             <div className="pt-2 pb-6 lg:w-4/5">
-              <Link href="/contact/demo">
-                <Button
-                  type="submit"
-                  color="gg"
-                  className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
-                >
-                  Book Demo
-                </Button>
-              </Link>
+              <Button
+                href="/contact/demo"
+                color="gg"
+                className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
+              >
+                Book Demo
+              </Button>
             </div>
             <div className="flex max-w-105 flex-row flex-wrap items-center justify-center gap-x-8 gap-y-6">
-              <Image src="/images/publishers/asmodee.png" alt="asmodee" width={112} height={49} className="shrink-0" />
+              <Image src="/images/publishers/asmodee.png" alt="Asmodee" width={112} height={49} className="shrink-0" />
               <Image
                 src="/images/publishers/ledergames.webp"
                 alt="Leder Games"
@@ -160,7 +157,7 @@ export function PublishersHero() {
               />
               <Image
                 src="/images/publishers/lpg.png"
-                alt="Lets Play Games"
+                alt="Let’s Play Games"
                 width={64}
                 height={64}
                 className="mr-2 shrink-0"

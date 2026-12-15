@@ -42,15 +42,13 @@ export async function PublisherEventsFeature() {
               Capture attendee details, follow up effortlessly, and track the impact long after the event ends.
             </p>
             <div className="pt-6 sm:pt-8 lg:w-4/5 lg:pt-10">
-              <Link href="/contact/demo">
-                <Button
-                  type="submit"
-                  color="gg"
-                  className="bg-white px-6! py-3! text-lg! text-gg-blue! active:bg-gray-100 md:hover:bg-gg-blue-faint"
-                >
-                  Book Demo
-                </Button>
-              </Link>
+              <Button
+                href="/contact/demo"
+                color="gg"
+                className="bg-white px-6! py-3! text-lg! text-gg-blue! active:bg-gray-100 md:hover:bg-gg-blue-faint"
+              >
+                Book Demo
+              </Button>
             </div>
           </div>
           <div className="col-span-1">

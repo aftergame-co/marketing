@@ -6,7 +6,6 @@ import Image from '@/components/Image'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
 import { ParallaxImage } from '@/components/ParallaxImage'
-import Link from 'next/link'
 
 function BackgroundIllustration(props: ComponentProps<'div'>) {
   let id = useId()
@@ -102,24 +101,20 @@ export function ConventionsHero() {
             </p>
             <p className="text-sm font-semibold lg:w-4/5">Bring people back next year, add your event to Aftergame.</p>
             <div className="flex flex-row gap-x-2 pt-2 md:gap-x-4 lg:w-4/5">
-              <Link href="https://aftergame.app/groups/create">
-                <Button
-                  type="submit"
-                  color="gg"
-                  className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
-                >
-                  Create your event
-                </Button>
-              </Link>
-              <Link href="/contact/organizer">
-                <Button
-                  type="submit"
-                  color="white"
-                  className="border-4 border-gg-blue bg-gg-blue-faint px-4! py-2! text-lg! text-gg-blue active:bg-gg-blue active:text-white md:hover:bg-gg-blue md:hover:text-white"
-                >
-                  Book Demo
-                </Button>
-              </Link>
+              <Button
+                href="https://aftergame.app/groups/create"
+                color="gg"
+                className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
+              >
+                Create your event
+              </Button>
+              <Button
+                href="/contact/organizer"
+                color="white"
+                className="border-4 border-gg-blue bg-gg-blue-faint px-4! py-2! text-lg! text-gg-blue active:bg-gg-blue active:text-white md:hover:bg-gg-blue md:hover:text-white"
+              >
+                Book Demo
+              </Button>
             </div>
 
             <p className="pt-12 pb-4 text-center text-xl text-gray-400 lg:pt-6 lg:text-left">

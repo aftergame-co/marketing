@@ -5,7 +5,6 @@ import { useId } from 'react'
 import Image from '@/components/Image'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
-import Link from 'next/link'
 import { BuildingStorefrontIcon } from '@heroicons/react/24/outline'
 
 function BackgroundIllustration(props: ComponentProps<'div'>) {
@@ -104,24 +103,20 @@ export function RetailersHero() {
               Become the gathering point, add your group to Aftergame today.
             </p>
             <div className="flex flex-row gap-x-2 pt-2 md:gap-x-4 lg:w-4/5">
-              <Link href="https://aftergame.app/groups/create">
-                <Button
-                  type="submit"
-                  color="gg"
-                  className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
-                >
-                  Create your group
-                </Button>
-              </Link>
-              <Link href="/contact/demo">
-                <Button
-                  type="submit"
-                  color="white"
-                  className="border-4 border-gg-blue bg-gg-blue-faint px-4! py-2! text-lg! text-gg-blue active:bg-gg-blue active:text-white md:hover:bg-gg-blue md:hover:text-white"
-                >
-                  Book Demo
-                </Button>
-              </Link>
+              <Button
+                href="https://aftergame.app/groups/create"
+                color="gg"
+                className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
+              >
+                Create your group
+              </Button>
+              <Button
+                href="/contact/demo"
+                color="white"
+                className="border-4 border-gg-blue bg-gg-blue-faint px-4! py-2! text-lg! text-gg-blue active:bg-gg-blue active:text-white md:hover:bg-gg-blue md:hover:text-white"
+              >
+                Book Demo
+              </Button>
             </div>
 
             <p className="pt-16 pb-4 text-center text-xl text-gray-400 lg:pt-6 lg:text-left">
@@ -183,7 +178,7 @@ export function RetailersHero() {
             <div className="absolute top-4 left-1/2 flex translate-x-6 items-center gap-x-2 rounded-2xl border-2 border-gray-100 bg-white p-3 lg:top-0">
               <Image
                 src="/images/communities/andy.jpeg"
-                alt="Tim image"
+                alt=""
                 width={32}
                 height={32}
                 className="shrink-0 rounded-full"
@@ -195,7 +190,7 @@ export function RetailersHero() {
             <div className="absolute top-90 left-1/2 flex translate-x-6 items-center gap-x-2 rounded-2xl border-2 border-gray-100 bg-white p-3 md:top-95 lg:top-90">
               <Image
                 src="/images/communities/josh.jpeg"
-                alt="Josh image"
+                alt=""
                 width={32}
                 height={32}
                 className="shrink-0 rounded-full"
@@ -208,7 +203,7 @@ export function RetailersHero() {
             <div className="absolute top-52 -left-6 flex items-center gap-x-2 rounded-2xl border-2 border-gray-100 bg-white p-3 sm:left-1/2 sm:-translate-x-72">
               <Image
                 src="/images/communities/kelly.jpeg"
-                alt="Anne image"
+                alt=""
                 width={32}
                 height={32}
                 className="shrink-0 rounded-full"

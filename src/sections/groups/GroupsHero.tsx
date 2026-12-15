@@ -5,7 +5,6 @@ import { useId } from 'react'
 import Image from '@/components/Image'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
-import Link from 'next/link'
 
 function BackgroundIllustration(props: ComponentProps<'div'>) {
   let id = useId()
@@ -104,19 +103,20 @@ export function GroupsHero() {
               makes organizing effortless and engagement inevitable.
             </p>
             <div className="flex flex-col gap-4 pt-2 sm:flex-row lg:w-4/5">
-              <Link href="#organizers-contact">
-                <Button color="gg" className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red">
-                  Get in touch
-                </Button>
-              </Link>
-              <Link href="#features">
-                <Button
-                  variant="outline"
-                  className="border-2 border-gg-blue px-6! py-3! text-lg! text-gg-blue hover:bg-gg-blue/5"
-                >
-                  See how it works
-                </Button>
-              </Link>
+              <Button
+                href="#organizers-contact"
+                color="gg"
+                className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
+              >
+                Get in touch
+              </Button>
+              <Button
+                href="#features"
+                variant="outline"
+                className="border-2 border-gg-blue px-6! py-3! text-lg! text-gg-blue hover:bg-gg-blue/5"
+              >
+                See how it works
+              </Button>
             </div>
             <div className="pt-10">
               <p className="mb-4 text-sm font-semibold text-gray-500">Trusted by organizers worldwide</p>

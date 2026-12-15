@@ -1,7 +1,6 @@
 import { CircleBackground } from '@/components/CircleBackground'
 import { Container } from '@/components/Container'
 import { Button } from '@/components/Button'
-import Link from 'next/link'
 
 export function ConventionsContact() {
   return (
@@ -16,15 +15,13 @@ export function ConventionsContact() {
             Join hundreds of organizers and reach out today to set up your event.
           </p>
           <div className="mt-8 flex justify-center align-middle">
-            <Link href="/contact/organizer">
-              <Button
-                type="submit"
-                color="black"
-                className="bg-white px-6! py-3! text-lg! hover:bg-gray-100 hover:text-gg-blue active:bg-gray-100 active:text-gg-blue"
-              >
-                Get in touch
-              </Button>
-            </Link>
+            <Button
+              href="/contact/organizer"
+              color="black"
+              className="bg-white px-6! py-3! text-lg! hover:bg-gray-100 hover:text-gg-blue active:bg-gray-100 active:text-gg-blue"
+            >
+              Get in touch
+            </Button>
           </div>
         </div>
       </Container>

@@ -1,0 +1,29 @@
+# Aftergame
+
+> Aftergame is a free social app for board game and tabletop players, clubs, game stores, conventions and publishers. Players find players and events near them, plan game nights, log plays with their group and manage their collection. Organizers run events, sell tickets and manage their community. It has no ads, runs on iPhone, Android and the web, and is available in English, French, German, Spanish, Portuguese, Italian, Polish and Japanese. Aftergame Ltd is based in New Zealand and was founded in 2022.
+
+## Who it is for
+
+- [Players](https://www.aftergame.co/): find players and events, log plays and see stats, manage a game collection, import plays from BG Stats, message other players.
+- [Clubs and gaming groups](https://www.aftergame.co/groups): a group page, events, members and shared play logs.
+- [Game stores and cafés](https://www.aftergame.co/retailers): recurring events, a game library players can browse, ticketing and check-in.
+- [Conventions](https://www.aftergame.co/conventions): a shared schedule, seat claiming, ticketing, check-in, a lending library and Play to Win competitions.
+- [Publishers](https://www.aftergame.co/publishers): demos and Play to Win at events, and an official publisher group.
+
+## Pricing
+
+- [Pricing](https://www.aftergame.co/pricing): Aftergame is free, with events of up to 50 attendees. Aftergame Plus for players costs US$2.49 a month or US$21.99 a year. Aftergame Star for organizers costs US$9.99 a month or US$89.99 a year, covers one group and allows events of up to 200 attendees. Anyone can sell tickets, for 3.5% of each sale plus Stripe's fee, with no per-badge fees and no attendee limit.
+
+## Get the app
+
+- [Web app](https://aftergame.app)
+- [App Store](https://apps.apple.com/us/app/aftergame/id6446225790)
+- [Google Play](https://play.google.com/store/apps/details?id=com.goodgamedata.goodgame)
+
+## More
+
+- [What's new](https://www.aftergame.co/releases): release notes for every version.
+- [Blog](https://www.aftergame.co/blog): guides for running groups, conventions and game nights.
+- [Help](https://aftergame.notion.site/): how to use the app.
+- [About](https://www.aftergame.co/about)
+- [Contact](https://www.aftergame.co/contact): hello@aftergame.co

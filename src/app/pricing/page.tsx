@@ -1,32 +1,16 @@
-import type { Metadata } from 'next'
 import { PricingHero } from '@/sections/pricing/PricingHero'
 import { PricingPlans } from '@/sections/pricing/PricingPlans'
 import { PricingTickets } from '@/sections/pricing/PricingTickets'
+import { PricingFaqs } from '@/sections/pricing/PricingFaqs'
 import { CallToAction } from '@/sections/CallToAction'
+import { pageMetadata } from '@/utils/site'
 
-export const metadata: Metadata = {
-  title: 'Pricing',
-  description: 'Our premium plans offer extra features to support this commitment.',
-  alternates: {
-    canonical: '/pricing',
-  },
-  openGraph: {
-    title: 'Pricing',
-    description: 'Our premium plans offer extra features to support this commitment.',
-    url: 'https://www.aftergame.co',
-    siteName: 'Aftergame',
-    images: [
-      {
-        url: 'https://www.aftergame.co/images/ag-thumbnail-new.png',
-        alt: 'Aftergame | The social tabletop gaming app',
-        width: 1200,
-        height: 630,
-      },
-    ],
-    locale: 'en-US',
-    type: 'website',
-  },
-}
+export const metadata = pageMetadata({
+  path: '/pricing',
+  title: 'Pricing: free, Aftergame Plus and Aftergame Star',
+  description:
+    'Aftergame is free with no ads. Plus for players from US$2.49 a month, Star for organizers from US$9.99, and ticketing at 3.5% plus Stripe fees.',
+})
 
 export default function Pricing() {
   return (
@@ -34,6 +18,7 @@ export default function Pricing() {
       <PricingHero />
       <PricingPlans />
       <PricingTickets />
+      <PricingFaqs />
       <CallToAction />
     </main>
   )

@@ -8,7 +8,26 @@ import clsx from 'clsx'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
 
-const plans = [
+const plans: Omit<PlanProps, 'activePeriod'>[] = [
+  {
+    name: 'Aftergame',
+    description: 'For everyone',
+    price: null,
+    button: {
+      label: 'Get started',
+      href: 'https://aftergame.app',
+    },
+    features: [
+      'Log plays with your group and see your stats',
+      'Manage your game collection',
+      'Import your plays from BG Stats',
+      'Find players and events near you',
+      'Message other players',
+      'Create groups and host events of up to 50 attendees²',
+      'Sell tickets at 3.5% plus Stripe fees',
+      'No ads',
+    ],
+  },
   {
     name: 'Aftergame Plus',
     description: 'For players',
@@ -16,7 +35,7 @@ const plans = [
     price: { Monthly: '$2.49', Annually: '$21.99' },
     button: {
       label: 'Subscribe',
-      href: 'https://aftergame.app/premium',
+      href: 'https://aftergame.app/premium?plan=plus',
     },
     features: [
       'Deep filters for games, plays, and stats',
@@ -34,14 +53,17 @@ const plans = [
     price: { Monthly: '$9.99', Annually: '$89.99' },
     button: {
       label: 'Subscribe',
-      href: 'https://aftergame.app/premium',
+      href: 'https://aftergame.app/premium?plan=star',
     },
     features: [
       'Everything in Aftergame Plus',
       'Give premium access to all group admins¹',
       'Host events of up to 200 attendees²',
       'Create recurring events on a schedule',
-      'Ticketing, waitlists, and event check-in',
+      'Waitlists and event check-in',
+      'Registration forms with your own questions',
+      'Play to Win competitions and entry forms',
+      'Rooms and tables for your venue',
       'Add your official game lending library',
       'Manage event volunteers',
       'Handle event and game submissions',
@@ -75,7 +97,8 @@ type Period = 'Monthly' | 'Annually'
 
 type PlanProps = {
   name: string
-  price: Record<Period, string>
+  /** null for the free plan */
+  price: Record<Period, string> | null
   description: string
   button: { label: string; href: string }
   features: string[]
@@ -88,7 +111,7 @@ function Plan({ name, price, description, button, features, featured = false, ac
     <section
       className={clsx(
         'flex flex-col overflow-hidden rounded-3xl p-6 border-2 border-gray-100',
-        featured ? 'order-first bg-gg-blue md:order-0' : 'bg-white',
+        featured ? 'order-first bg-gg-blue lg:order-0' : 'bg-white',
       )}
     >
       <h3 className={clsx('flex items-center font-semibold text-xl', featured ? 'text-white' : 'text-gray-900')}>
@@ -98,28 +121,34 @@ function Plan({ name, price, description, button, features, featured = false, ac
         {description}
       </p>
       <p className={clsx('relative mt-5 flex text-3xl tracking-tight', featured ? 'text-white' : 'text-gray-900')}>
-        <span
-          aria-hidden={activePeriod === 'Annually'}
-          className={clsx(
-            'transition duration-300',
-            activePeriod === 'Annually' && 'pointer-events-none translate-x-6 select-none opacity-0',
-          )}
-        >
-          <span className={clsx('pt-2 pr-1 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>US</span>
-          {price.Monthly}
-          <span className={clsx('pt-2 pl-2 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>/ month</span>
-        </span>
-        <span
-          aria-hidden={activePeriod === 'Monthly'}
-          className={clsx(
-            'absolute left-0 top-0 transition duration-300',
-            activePeriod === 'Monthly' && 'pointer-events-none -translate-x-6 select-none opacity-0',
-          )}
-        >
-          <span className={clsx('pt-2 pr-1 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>US</span>
-          {price.Annually}
-          <span className={clsx('pt-2 pl-2 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>/ year</span>
-        </span>
+        {price ? (
+          <>
+            <span
+              aria-hidden={activePeriod === 'Annually'}
+              className={clsx(
+                'transition duration-300',
+                activePeriod === 'Annually' && 'pointer-events-none translate-x-6 select-none opacity-0',
+              )}
+            >
+              <span className={clsx('pt-2 pr-1 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>US</span>
+              {price.Monthly}
+              <span className={clsx('pt-2 pl-2 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>/ month</span>
+            </span>
+            <span
+              aria-hidden={activePeriod === 'Monthly'}
+              className={clsx(
+                'absolute left-0 top-0 transition duration-300',
+                activePeriod === 'Monthly' && 'pointer-events-none -translate-x-6 select-none opacity-0',
+              )}
+            >
+              <span className={clsx('pt-2 pr-1 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>US</span>
+              {price.Annually}
+              <span className={clsx('pt-2 pl-2 text-lg', featured ? 'text-grey-100' : 'text-gray-800')}>/ year</span>
+            </span>
+          </>
+        ) : (
+          'Free'
+        )}
       </p>
       <div className="order-last mt-6">
         <ul
@@ -142,7 +171,9 @@ function Plan({ name, price, description, button, features, featured = false, ac
         target="_blank"
         color={featured ? 'white' : 'gg'}
         className="mt-6"
-        aria-label={`Get started with the ${name} plan for ${price[activePeriod]}`}
+        aria-label={
+          price ? `Get started with the ${name} plan for ${price[activePeriod]}` : `Get started with ${name} for free`
+        }
       >
         {button.label}
       </Button>
@@ -205,7 +236,7 @@ export function PricingPlans() {
           </div>
         </div>
 
-        <div className="mx-auto mt-8 grid max-w-3xl grid-cols-1 items-start gap-x-8 gap-y-8 md:mt-10 md:grid-cols-2 lg:max-w-4xl">
+        <div className="mx-auto mt-8 grid max-w-xl grid-cols-1 items-start gap-x-8 gap-y-8 md:mt-10 lg:max-w-6xl lg:grid-cols-3">
           {plans.map((plan) => (
             <Plan key={plan.name} {...plan} activePeriod={activePeriod} />
           ))}

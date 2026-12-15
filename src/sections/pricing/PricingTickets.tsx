@@ -1,11 +1,10 @@
 import { Container } from '@/components/Container'
 import { ArrowTopRightOnSquareIcon } from '@heroicons/react/20/solid'
 import { Button } from '@/components/Button'
-import Link from 'next/link'
 
 export function PricingTickets() {
   return (
-    <section id="ticket-pricing" aria-label="Handle your entire event in Aftergame" className="pt-16 pb-32">
+    <section id="ticket-pricing" aria-label="Handle your entire event in Aftergame" className="pt-16 pb-20">
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-medium tracking-tight text-gray-900">Handle your entire event on Aftergame</h2>
@@ -43,24 +42,20 @@ export function PricingTickets() {
         <div className="mx-auto mt-10 max-w-3xl text-center">
           <p className="text-sm font-semibold">Ditch the extra costs. Use Aftergame for your next event.</p>
           <div className="flex flex-row justify-center gap-x-2 pt-4 md:gap-x-4">
-            <Link href="https://aftergame.app/groups/create">
-              <Button
-                type="submit"
-                color="gg"
-                className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
-              >
-                Create your event
-              </Button>
-            </Link>
-            <Link href="/contact/organizer">
-              <Button
-                type="submit"
-                color="white"
-                className="border-4 border-gg-blue bg-gg-blue-faint px-4! py-2! text-lg! text-gg-blue active:bg-gg-blue active:text-white md:hover:bg-gg-blue md:hover:text-white"
-              >
-                Book Demo
-              </Button>
-            </Link>
+            <Button
+              href="https://aftergame.app/groups/create"
+              color="gg"
+              className="bg-gg-blue px-6! py-3! text-lg! active:bg-gg-red md:hover:bg-gg-red"
+            >
+              Create your event
+            </Button>
+            <Button
+              href="/contact/organizer"
+              color="white"
+              className="border-4 border-gg-blue bg-gg-blue-faint px-4! py-2! text-lg! text-gg-blue active:bg-gg-blue active:text-white md:hover:bg-gg-blue md:hover:text-white"
+            >
+              Book Demo
+            </Button>
           </div>
         </div>
       </Container>

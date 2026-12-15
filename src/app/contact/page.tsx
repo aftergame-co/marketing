@@ -1,16 +1,16 @@
-import type { Metadata } from 'next'
 import { Container } from '@/components/Container'
 import Link from 'next/link'
 import { EnvelopeIcon } from '@heroicons/react/24/outline'
 import { InstagramLogo, FacebookLogo, LinkedInLogo, DiscordLogo, BlueksyLogo } from '@/components/SocialLogos'
 import { CallToAction } from '@/sections/CallToAction'
+import { SOCIAL_URLS, pageMetadata } from '@/utils/site'
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: '/contact',
   title: 'Contact',
-  alternates: {
-    canonical: '/contact',
-  },
-}
+  description:
+    'Get in touch with the Aftergame team for support, partnerships or general questions, or join our community on Discord.',
+})
 
 export default function Contact() {
   return (
@@ -41,7 +41,7 @@ export default function Contact() {
 
               <div className="mt-4 flex flex-wrap gap-2">
                 <Link
-                  href="https://www.facebook.com/AftergameApp"
+                  href={SOCIAL_URLS.facebook}
                   target="_blank"
                   aria-label="Facebook"
                   className="flex h-9 w-auto justify-center rounded-lg p-2 align-middle text-gray-500 hover:bg-gray-200 hover:text-facebook-blue"
@@ -50,7 +50,7 @@ export default function Contact() {
                   <p className="ml-2 text-lg leading-tight">Facebook</p>
                 </Link>
                 <Link
-                  href="https://www.linkedin.com/company/aftergame-co"
+                  href={SOCIAL_URLS.linkedIn}
                   target="_blank"
                   aria-label="LinkedIn"
                   className="flex h-9 w-auto justify-center rounded-lg p-2 align-middle text-gray-500 hover:bg-gray-200 hover:text-linkedin-blue"
@@ -59,7 +59,7 @@ export default function Contact() {
                   <p className="ml-2 text-lg leading-tight">LinkedIn</p>
                 </Link>
                 <Link
-                  href="https://discord.gg/XMYxvJ3ge2"
+                  href={SOCIAL_URLS.discord}
                   target="_blank"
                   aria-label="Discord"
                   className="flex h-9 w-auto justify-center rounded-lg p-2.25 align-middle text-gray-500 hover:bg-gray-200 hover:text-discord-blurple"
@@ -68,7 +68,7 @@ export default function Contact() {
                   <p className="ml-2 text-lg leading-tight">Discord</p>
                 </Link>
                 <Link
-                  href="https://www.instagram.com/aftergameapp"
+                  href={SOCIAL_URLS.instagram}
                   target="_blank"
                   aria-label="Instagram"
                   className="flex h-9 w-auto justify-center rounded-lg py-0.5 pr-2 pl-0.5 align-middle text-gray-500 hover:bg-gray-200 hover:text-instagram-pink"
@@ -77,7 +77,7 @@ export default function Contact() {
                   <p className="mt-1.5 ml-0.5 text-lg leading-tight">Instagram</p>
                 </Link>
                 <Link
-                  href="https://bsky.app/profile/aftergame.app"
+                  href={SOCIAL_URLS.bluesky}
                   target="_blank"
                   aria-label="Bluesky"
                   className="flex h-9 w-auto justify-center rounded-lg p-2 align-middle text-gray-500 hover:bg-gray-200 hover:text-bluesky-blue"

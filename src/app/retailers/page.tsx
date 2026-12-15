@@ -1,4 +1,3 @@
-import type { Metadata } from 'next'
 import { RetailersContact } from '@/sections/retailers/RetailersContact'
 import { RetailersHero } from '@/sections/retailers/RetailersHero'
 import { RetailersOverview } from '@/sections/retailers/RetailersOverview'
@@ -6,32 +5,14 @@ import { RetailersEmbed } from '@/sections/retailers/RetailersEmbed'
 import { RetailersPrimary } from '@/sections/retailers/RetailersPrimary'
 import { RetailersSecondary } from '@/sections/retailers/RetailersSecondary'
 import { RetailersPosts } from '@/sections/retailers/RetailersPosts'
+import { pageMetadata } from '@/utils/site'
 
-export const metadata: Metadata = {
-  title: 'Retailers',
+export const metadata = pageMetadata({
+  path: '/retailers',
+  title: 'Events, game library and community tools for game stores',
   description:
-    'We know a lot goes into running a successful tabletop business. We are here with the tools to engage players, fill tables, and keep them coming back.',
-  alternates: {
-    canonical: '/retailers',
-  },
-  openGraph: {
-    title: 'Retailers',
-    description:
-      'We know a lot goes into running a successful tabletop business. We are here with the tools to engage players, fill tables, and keep them coming back.',
-    url: 'https://www.aftergame.co',
-    siteName: 'Aftergame',
-    images: [
-      {
-        url: 'https://www.aftergame.co/images/ag-thumbnail-new.png',
-        alt: 'Aftergame | The social tabletop gaming app',
-        width: 1200,
-        height: 630,
-      },
-    ],
-    locale: 'en-US',
-    type: 'website',
-  },
-}
+    'Fill tables with recurring events, a game library players can browse, ticketing and check-in, and notifications to local players who want your games.',
+})
 
 export default function Retailers() {
   return (

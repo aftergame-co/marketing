@@ -12,17 +12,18 @@ import {
   getReleases,
   releaseDescription,
   releaseHeading,
-  releasesMetadata,
   renderRelease,
 } from '@/utils/releases'
+import { FEEDS, SOCIAL_URLS, pageMetadata } from '@/utils/site'
 
 // Releases shown in full; older ones are listed with a link to their own page
 const LATEST_COUNT = 10
 
-export const metadata = releasesMetadata({
+export const metadata = pageMetadata({
   path: '/releases',
   title: 'Releases',
   description: 'What’s new in Aftergame: the release notes for every app update.',
+  feeds: [FEEDS.releases],
 })
 
 export default async function Releases() {
@@ -49,7 +50,7 @@ export default async function Releases() {
           <p className="mt-6 text-xl text-gray-600">Join our community to follow our updates.</p>
           <div className="mt-2 flex gap-2">
             <Link
-              href="https://www.facebook.com/AftergameApp"
+              href={SOCIAL_URLS.facebook}
               target="_blank"
               aria-label="Facebook"
               className="flex h-9 w-auto justify-center rounded-lg p-2 align-middle text-gray-500 hover:bg-gray-200 hover:text-facebook-blue"
@@ -58,7 +59,7 @@ export default async function Releases() {
               <p className="ml-2 text-lg leading-tight">Facebook</p>
             </Link>
             <Link
-              href="https://discord.gg/XMYxvJ3ge2"
+              href={SOCIAL_URLS.discord}
               target="_blank"
               aria-label="Discord"
               className="flex h-9 w-auto justify-center rounded-lg p-2.25 align-middle text-gray-500 hover:bg-gray-200 hover:text-discord-blurple"
@@ -67,7 +68,7 @@ export default async function Releases() {
               <p className="ml-2 text-lg leading-tight">Discord</p>
             </Link>
             <Link
-              href="https://www.instagram.com/aftergameapp"
+              href={SOCIAL_URLS.instagram}
               target="_blank"
               aria-label="Instagram"
               className="flex h-9 w-auto justify-center rounded-lg py-0.5 pr-2 pl-0.5 align-middle text-gray-500 hover:bg-gray-200 hover:text-instagram-pink"
@@ -76,7 +77,7 @@ export default async function Releases() {
               <p className="mt-1.5 ml-0.5 text-lg leading-tight">Instagram</p>
             </Link>
             <Link
-              href="https://bsky.app/profile/aftergame.app"
+              href={SOCIAL_URLS.bluesky}
               target="_blank"
               aria-label="Bluesky"
               className="flex h-9 w-auto justify-center rounded-lg p-2 align-middle text-gray-500 hover:bg-gray-200 hover:text-bluesky-blue"

@@ -6,57 +6,77 @@ import type { ReactNode } from 'react'
 import Script from 'next/script'
 import { Footer } from '@/sections/Footer'
 import { Header } from '@/sections/Header'
-import { FEEDS, pageAlternates } from '@/utils/site'
+import {
+  APP_STORE_URL,
+  DEFAULT_OG_IMAGE,
+  FEEDS,
+  GOOGLE_PLAY_URL,
+  ORGANIZATION_ID,
+  SITE_DESCRIPTION,
+  SITE_TITLE,
+  SITE_URL,
+  SOCIAL_URLS,
+  pageAlternates,
+} from '@/utils/site'
 
 export const metadata: Metadata = {
   title: {
-    default: 'Aftergame | The social tabletop gaming app',
+    default: SITE_TITLE,
     template: '%s | Aftergame',
   },
   applicationName: 'Aftergame',
-  description:
-    'Gather your group, find events, plan epic game nights, create shared play logs, and easily manage your collection on Aftergame.',
-  keywords: [
-    'After game',
-    'tabletop game',
-    'board game',
-    'boardgames',
-    'boardgame',
-    'board',
-    'games',
-    'play logging',
-    'statistics',
-    'leaderboard',
-  ],
-  metadataBase: new URL('https://www.aftergame.co'),
+  description: SITE_DESCRIPTION,
+  metadataBase: new URL(SITE_URL),
   alternates: pageAlternates('/', [FEEDS.blog, FEEDS.releases]),
   openGraph: {
     title: {
-      default: 'Aftergame | The social tabletop gaming app',
+      default: SITE_TITLE,
       template: '%s | Aftergame',
     },
-    description:
-      'Gather your group, find events, plan epic game nights, create shared play logs, and easily manage your collection on Aftergame.',
-    url: 'https://www.aftergame.co',
+    description: SITE_DESCRIPTION,
+    url: SITE_URL,
     siteName: 'Aftergame',
-    images: [
-      {
-        url: 'https://www.aftergame.co/images/ag-thumbnail-new.png',
-        alt: 'Aftergame | The social tabletop gaming app',
-        width: 1200,
-        height: 630,
-      },
-    ],
+    images: [DEFAULT_OG_IMAGE],
     locale: 'en-US',
     type: 'website',
   },
 }
 
+// schema.org description of the company, the site and the app, for search engines and AI answer engines
 const structuredData = {
   '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'Aftergame',
-  url: 'https://www.aftergame.co',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': ORGANIZATION_ID,
+      name: 'Aftergame',
+      legalName: 'Aftergame Ltd',
+      url: SITE_URL,
+      logo: `${SITE_URL}/ag-logo.png`,
+      email: 'hello@aftergame.co',
+      foundingDate: '2022',
+      address: { '@type': 'PostalAddress', addressCountry: 'NZ' },
+      sameAs: [APP_STORE_URL, GOOGLE_PLAY_URL, ...Object.values(SOCIAL_URLS)],
+    },
+    {
+      '@type': 'WebSite',
+      name: 'Aftergame',
+      url: SITE_URL,
+      publisher: { '@id': ORGANIZATION_ID },
+    },
+    {
+      '@type': 'MobileApplication',
+      name: 'Aftergame',
+      description: SITE_DESCRIPTION,
+      url: SITE_URL,
+      operatingSystem: 'iOS, Android, Web',
+      applicationCategory: 'SocialNetworkingApplication',
+      inLanguage: ['en', 'fr', 'de', 'es', 'pt', 'it', 'pl', 'ja'],
+      installUrl: [APP_STORE_URL, GOOGLE_PLAY_URL],
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      publisher: { '@id': ORGANIZATION_ID },
+    },
+  ],
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -64,7 +84,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html className="h-full bg-gray-50 antialiased" lang="en">
       <head>
         <meta property="fb:app_id" content="317542250869616" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}
+        />
 
         {/* <!-- Google tag (gtag.js) --> */}
         <Script

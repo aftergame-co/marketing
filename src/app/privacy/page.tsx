@@ -1,12 +1,11 @@
-import type { Metadata } from 'next'
 import { Container } from '@/components/Container'
+import { pageMetadata } from '@/utils/site'
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: '/privacy',
   title: 'Privacy Policy',
-  alternates: {
-    canonical: '/privacy',
-  },
-}
+  description: 'How Aftergame collects, uses and protects your personal information.',
+})
 
 export default function Privacy() {
   return (

@@ -3,13 +3,12 @@
 
 import fs from 'fs'
 import path from 'path'
-import type { Metadata } from 'next'
 import matter from 'gray-matter'
 import { imageSize } from 'image-size'
 import { format, parseISO } from 'date-fns'
 import { getSortedPostsData } from '@/utils/posts'
 import { type ClassMap, type MarkdownOptions, markdownToHtml, markdownToText } from '@/utils/markdown'
-import { DEFAULT_OG_IMAGE, FEEDS, SITE_URL, pageAlternates } from '@/utils/site'
+import { SITE_URL } from '@/utils/site'
 
 export type ChangeType = 'feature' | 'improvement' | 'fix'
 export type PremiumPlan = 'plus' | 'star'
@@ -255,44 +254,4 @@ export function releaseDescription(release: Release, max = 160) {
   ].filter(Boolean)
   const list = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts[0]
   return `${releasePageTitle(release)}, released ${formatReleaseDate(release.date)}: ${list}.`
-}
-
-// Full metadata for releases pages (Next merges metadata shallowly, so partial
-// alternates/openGraph objects would drop the root layout's feed links and site name)
-export function releasesMetadata({
-  path,
-  title,
-  description,
-  image,
-  publishedTime,
-}: {
-  path: string
-  title: string
-  description: string
-  image?: ImageInfo & { alt?: string }
-  publishedTime?: string
-}): Metadata {
-  const ogImage = image
-    ? {
-        url: `${SITE_URL}${image.src}`,
-        width: image.width,
-        height: image.height,
-        alt: image.alt ?? title,
-      }
-    : DEFAULT_OG_IMAGE
-  return {
-    title,
-    description,
-    alternates: pageAlternates(path, [FEEDS.releases]),
-    openGraph: {
-      title,
-      description,
-      url: `${SITE_URL}${path}`,
-      siteName: 'Aftergame',
-      locale: 'en-US',
-      type: publishedTime ? 'article' : 'website',
-      ...(publishedTime && { publishedTime }),
-      images: [ogImage],
-    },
-  }
 }

@@ -12,9 +12,9 @@ import {
   releaseDescription,
   releaseHeading,
   releasePageTitle,
-  releasesMetadata,
   renderRelease,
 } from '@/utils/releases'
+import { FEEDS, pageMetadata } from '@/utils/site'
 
 // Pre-render every release at build time; unknown slugs 404
 export const dynamicParams = false
@@ -27,12 +27,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const { release } = getReleaseBySlug(slug) ?? notFound()
 
-  return releasesMetadata({
+  return pageMetadata({
     path: `/releases/${slug}`,
     title: releasePageTitle(release),
     description: releaseDescription(release),
     image: release.ogImage ?? release.images[0],
     publishedTime: release.date,
+    feeds: [FEEDS.releases],
   })
 }
 

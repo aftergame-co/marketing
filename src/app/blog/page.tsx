@@ -1,16 +1,17 @@
-import type { Metadata } from 'next'
 import { Container } from '@/components/Container'
 import { CallToAction } from '@/sections/CallToAction'
 import Image from '@/components/Image'
 import Link from 'next/link'
 import { getSortedPostsData } from '@/utils/posts'
 import { RssLink } from '@/components/RssLink'
-import { FEEDS, pageAlternates } from '@/utils/site'
+import { FEEDS, pageMetadata } from '@/utils/site'
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: '/blog',
   title: 'Blog',
-  alternates: pageAlternates('/blog', [FEEDS.blog]),
-}
+  description: 'Guides for running board game groups, conventions and game nights, plus news from the Aftergame team.',
+  feeds: [FEEDS.blog],
+})
 
 export default function Blog() {
   const allPostsData = getSortedPostsData()

@@ -1,12 +1,11 @@
-import type { Metadata } from 'next'
 import { Container } from '@/components/Container'
+import { pageMetadata } from '@/utils/site'
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: '/terms',
   title: 'Terms of Service',
-  alternates: {
-    canonical: '/terms',
-  },
-}
+  description: 'The terms that apply when you use Aftergame.',
+})
 
 export default function Terms() {
   return (

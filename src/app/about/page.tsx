@@ -1,17 +1,16 @@
-import type { Metadata } from 'next'
 import { Container } from '@/components/Container'
 import { LinkedInLogo } from '@/components/SocialLogos'
 import { CallToAction } from '@/sections/CallToAction'
 import Image from '@/components/Image'
 import Link from 'next/link'
+import { pageMetadata } from '@/utils/site'
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: '/about',
   title: 'About us',
-  description: 'Our mission is to organise the world’s game data and make it useful',
-  alternates: {
-    canonical: '/about',
-  },
-}
+  description:
+    'Aftergame started in late 2022 when John Brent and Eric Poulin built an app to log the games they played together. Read our story and meet the team.',
+})
 
 export default function About() {
   const team = [
@@ -135,7 +134,7 @@ export default function About() {
               <div className="relative h-120">
                 <Image
                   src="/images/about/eli-chalene-convention.jpg"
-                  alt="Eric and John in the local paper"
+                  alt="Eli and Chalene from the Aftergame team at a board game convention"
                   fill
                   sizes="(min-width: 1024px) 50vw, 100vw"
                   className="rounded-2xl object-cover object-top"

@@ -120,6 +120,8 @@ The blog uses:
 - Dynamic routes via `src/app/blog/[id]/page.tsx` (`params` is a Promise in Next 15+, so `await params`)
 - An RSS feed at `/blog/feed.xml` (`src/app/blog/feed.xml/route.ts`, built with `src/utils/feed.ts`)
 
+Raw HTML in a post passes through as is, for layouts markdown can't do (text beside an image). Tailwind scans only `src/`, so it can use only classes `src/` already uses: search for the whole class, since `w-64` also matches inside `min-w-64`. Keep images inside it as markdown (`![alt](/images/...)`, blank lines around), since the feed makes only markdown links and images absolute.
+
 ### Releases
 
 Release notes are written once, in the app (`../app/src/hooks/useChangelog/changelog.tsx`). The process doc is `ops/docs/how-to/release-notes.md`.

@@ -42,7 +42,7 @@ export default async function Releases() {
   return (
     <main className="pt-52">
       <Container>
-        <div className="mx-auto max-w-3xl pb-32 lg:mx-0">
+        <div className="mx-auto max-w-2xl pb-28">
           <h1 className="text-5xl font-medium tracking-tighter text-gray-900 md:text-5xl md:tracking-tight xl:text-6xl">
             What’s new
           </h1>
@@ -101,7 +101,7 @@ export default async function Releases() {
           {/* Old links like /releases#3.4 land on the newest build of that version */}
           {release.versionAnchor && <span id={release.version} className="block scroll-mt-24" />}
           <Container>
-            <div className="max-w-2xl">
+            <div className="mx-auto max-w-2xl">
               <ReleaseEntry
                 release={release}
                 labels={labels}
@@ -115,7 +115,7 @@ export default async function Releases() {
       ))}
       <section aria-labelledby="earlier-releases" className="border-t border-gray-200 py-16 sm:pb-24">
         <Container>
-          <div className="max-w-2xl">
+          <div className="mx-auto max-w-2xl">
             <h2 id="earlier-releases" className="text-3xl font-medium tracking-tight text-gray-900">
               Earlier releases
             </h2>

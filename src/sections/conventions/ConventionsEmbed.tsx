@@ -31,6 +31,7 @@ export function ConventionsEmbed() {
                 title="Aftergame event"
                 width="100%"
                 height="540"
+                loading="lazy"
                 frameBorder="0"
               ></iframe>
             </div>
@@ -57,6 +58,7 @@ export function ConventionsEmbed() {
                 title="Aftergame game list"
                 width="100%"
                 height="540"
+                loading="lazy"
                 frameBorder="0"
               ></iframe>
             </div>

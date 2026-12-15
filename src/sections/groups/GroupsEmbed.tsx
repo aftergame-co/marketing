@@ -66,6 +66,7 @@ export function GroupsEmbed() {
                 title={embeds[currentSlide].title}
                 width="100%"
                 height="540"
+                loading="lazy"
                 style={{ border: '1px solid #c6c5d0', borderRadius: '8px' }}
               />
             </div>

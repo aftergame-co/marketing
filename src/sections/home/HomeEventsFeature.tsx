@@ -9,10 +9,10 @@ export async function HomeEventsFeature() {
   const caseStudyPost = await getPostData('how-aftergame-transformed-play-con-a-game-changer-for-event-organizers')
 
   return (
-    <section id="features" aria-label="Over 8,000 events hosted" className="bg-gg-blue py-20">
+    <section id="events" aria-labelledby="events-title" className="bg-gg-blue py-20">
       <Container>
         <div className="mx-auto lg:mx-0">
-          <h2 className="text-4xl font-medium tracking-tighter text-white lg:tracking-tight">
+          <h2 id="events-title" className="text-4xl font-medium tracking-tighter text-white lg:tracking-tight">
             Over 20,000 events and 100 conventions hosted
           </h2>
           <p className="mt-2 max-w-2xl text-xl text-gray-100 lg:max-w-3xl">
@@ -32,7 +32,7 @@ export async function HomeEventsFeature() {
             <h3 className="mt-6 mb-2 text-xl font-medium text-white">Keep everyone in the loop</h3>
             <p className="text-sm text-gray-100">
               Post announcements, threaded discussions for every post, game, or event and push notifications for all
-              updates ensures no one misses outs.
+              updates ensure no one misses out.
             </p>
             <h3 className="mt-6 mb-2 text-xl font-medium text-white">We understand what tabletop events need</h3>
             <p className="text-sm text-gray-100">
@@ -40,15 +40,13 @@ export async function HomeEventsFeature() {
               data reports, and more packed into a simple and modern interface.
             </p>
             <div className="pt-8 sm:pt-12 lg:w-4/5 lg:pt-14">
-              <Link href="/conventions">
-                <Button
-                  type="submit"
-                  color="gg"
-                  className="bg-white px-6! py-3! text-lg! text-gg-blue! active:bg-gray-100 md:hover:bg-gg-blue-faint"
-                >
-                  Learn more
-                </Button>
-              </Link>
+              <Button
+                href="/conventions"
+                color="gg"
+                className="bg-white px-6! py-3! text-lg! text-gg-blue! active:bg-gray-100 md:hover:bg-gg-blue-faint"
+              >
+                Learn more
+              </Button>
             </div>
           </div>
           <div className="col-span-1">

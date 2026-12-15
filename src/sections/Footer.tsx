@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Container } from '@/components/Container'
 import { Logo } from '@/components/Logo'
 import { FacebookLogo, LinkedInLogo, DiscordLogo, InstagramLogo, BlueksyLogo } from '@/components/SocialLogos'
+import { APP_STORE_URL, GOOGLE_PLAY_URL, SOCIAL_URLS } from '@/utils/site'
 
 // Evaluated once per build (the site is a static export)
 const YEAR = new Date().getFullYear()
@@ -19,7 +20,7 @@ export function Footer() {
             </div>
             <div className="mt-4 ml-14.75 flex gap-0.5 pl-px">
               <Link
-                href="https://www.facebook.com/AftergameApp"
+                href={SOCIAL_URLS.facebook}
                 target="_blank"
                 aria-label="Facebook"
                 className="flex h-8 w-8 self-center rounded-lg p-1.5 align-middle text-gray-500 hover:bg-gray-200 hover:text-facebook-blue"
@@ -27,7 +28,7 @@ export function Footer() {
                 <FacebookLogo />
               </Link>
               <Link
-                href="https://www.linkedin.com/company/aftergame-co"
+                href={SOCIAL_URLS.linkedIn}
                 target="_blank"
                 aria-label="LinkedIn"
                 className="flex h-8 w-8 self-center rounded-lg p-1.75 align-middle text-gray-500 hover:bg-gray-200 hover:text-linkedin-blue"
@@ -35,7 +36,7 @@ export function Footer() {
                 <LinkedInLogo />
               </Link>
               <Link
-                href="https://discord.gg/XMYxvJ3ge2"
+                href={SOCIAL_URLS.discord}
                 target="_blank"
                 aria-label="Discord"
                 className="flex h-8 w-8 self-center rounded-lg p-1.25 align-middle text-gray-500 hover:bg-gray-200 hover:text-discord-blurple"
@@ -43,7 +44,7 @@ export function Footer() {
                 <DiscordLogo />
               </Link>
               <Link
-                href="https://www.instagram.com/aftergameapp"
+                href={SOCIAL_URLS.instagram}
                 target="_blank"
                 aria-label="Instagram"
                 className="flex h-8 w-8 self-center rounded-lg align-middle text-gray-500 hover:bg-gray-200 hover:text-instagram-pink"
@@ -51,7 +52,7 @@ export function Footer() {
                 <InstagramLogo />
               </Link>
               <Link
-                href="https://bsky.app/profile/aftergame.app"
+                href={SOCIAL_URLS.bluesky}
                 target="_blank"
                 aria-label="Bluesky"
                 className="flex h-8 w-8 self-center rounded-lg p-1.5 align-middle text-gray-500 hover:bg-gray-200 hover:text-bluesky-blue"
@@ -61,15 +62,12 @@ export function Footer() {
             </div>
           </div>
           <div className="col-span-2">
-            <h3 id="faqs-title" className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">
-              Product
-            </h3>
+            <h3 className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">Product</h3>
             <ul>
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/releases"
-                  aria-label="What’s new"
                 >
                   What’s new
                 </Link>
@@ -78,7 +76,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/pricing"
-                  aria-label="Pricing"
                 >
                   Pricing
                 </Link>
@@ -86,8 +83,7 @@ export function Footer() {
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
-                  href="https://apps.apple.com/us/app/aftergame/id6446225790"
-                  aria-label="Download for iOS"
+                  href={APP_STORE_URL}
                   target="_blank"
                 >
                   Download on iOS
@@ -96,8 +92,7 @@ export function Footer() {
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
-                  href="https://play.google.com/store/apps/details?id=com.goodgamedata.goodgame#"
-                  aria-label="Download for Android"
+                  href={GOOGLE_PLAY_URL}
                   target="_blank"
                 >
                   Download on Android
@@ -106,15 +101,12 @@ export function Footer() {
             </ul>
           </div>
           <div className="col-span-2">
-            <h3 id="faqs-title" className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">
-              Solutions
-            </h3>
+            <h3 className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">Solutions</h3>
             <ul>
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/conventions"
-                  aria-label="Conventions and Events"
                 >
                   Conventions
                 </Link>
@@ -123,7 +115,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/publishers"
-                  aria-label="Publishers"
                 >
                   Publishers
                 </Link>
@@ -132,7 +123,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/retailers"
-                  aria-label="Retailers"
                 >
                   Retailers
                 </Link>
@@ -141,15 +131,12 @@ export function Footer() {
           </div>
           <div className="col-span-4 hidden lg:block xl:hidden"></div>
           <div className="col-span-2">
-            <h3 id="faqs-title" className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">
-              Resources
-            </h3>
+            <h3 className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">Resources</h3>
             <ul>
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/blog"
-                  aria-label="Blog"
                 >
                   Blog
                 </Link>
@@ -158,8 +145,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="https://aftergame.notion.site/"
-                  aria-label="App help"
-                  target="_blank"
                 >
                   Help site
                 </Link>
@@ -168,8 +153,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="https://aftergame.notion.site/organizers"
-                  aria-label="Organizer help"
-                  target="_blank"
                 >
                   Organizer help
                 </Link>
@@ -178,8 +161,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="https://aftergame.notion.site/media-kit"
-                  aria-label="Media kit"
-                  target="_blank"
                 >
                   Media kit
                 </Link>
@@ -188,8 +169,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="https://aftergame.notion.site/faq"
-                  aria-label="FAQ"
-                  target="_blank"
                 >
                   FAQ
                 </Link>
@@ -197,15 +176,12 @@ export function Footer() {
             </ul>
           </div>
           <div className="col-span-2">
-            <h3 id="faqs-title" className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">
-              Company
-            </h3>
+            <h3 className="mt-5 mb-2 text-lg leading-6 font-semibold text-gray-900">Company</h3>
             <ul>
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/about"
-                  aria-label="About"
                 >
                   About
                 </Link>
@@ -214,7 +190,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/contact"
-                  aria-label="Contact"
                 >
                   Contact
                 </Link>
@@ -223,7 +198,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/privacy"
-                  aria-label="Privacy"
                 >
                   Privacy Policy
                 </Link>
@@ -232,7 +206,6 @@ export function Footer() {
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
                   href="/terms"
-                  aria-label="Terms"
                 >
                   Terms of Service
                 </Link>

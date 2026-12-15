@@ -30,7 +30,7 @@ const features = [
 
 export function PublishersCommunity() {
   return (
-    <section id="secondary-features" aria-label="Grow Your Player Community, Everywhere" className="py-20 sm:py-32">
+    <section id="community" aria-label="Grow Your Player Community, Everywhere" className="py-20 sm:py-32">
       <Container>
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-medium tracking-tight text-gray-900">

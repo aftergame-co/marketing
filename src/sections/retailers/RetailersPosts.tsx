@@ -7,7 +7,7 @@ export function RetailersPosts() {
   const allPostsData = getSortedPostsData()
 
   return (
-    <section id="secondary-features" aria-label="Posts to help with your tabletop community" className="py-20 sm:py-32">
+    <section id="posts" aria-label="Posts to help with your tabletop community" className="py-20 sm:py-32">
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-medium tracking-tight text-gray-900">

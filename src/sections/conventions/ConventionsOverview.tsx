@@ -18,14 +18,14 @@ export function ConventionsOverview() {
   let isInView4 = useInView(ref4, { once: true, amount: 0.4 })
   return (
     <section
-      id="features"
-      aria-label="The social tabletop gaming app"
+      id="overview"
+      aria-labelledby="overview-title"
       className="bg-gg-blue pt-20 pb-8 sm:pt-32"
       ref={containerRef}
     >
       <Container>
         <div className="mx-auto max-w-3xl lg:mx-0 lg:max-w-4xl">
-          <h2 className="text-4xl font-medium tracking-tighter text-white lg:tracking-tight">
+          <h2 id="overview-title" className="text-4xl font-medium tracking-tighter text-white lg:tracking-tight">
             Smoother events, way less effort
           </h2>
           <p className="mt-2 text-xl text-gray-100 lg:mb-10">

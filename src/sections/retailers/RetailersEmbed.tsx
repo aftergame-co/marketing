@@ -5,7 +5,7 @@ import Image from '@/components/Image'
 
 export function RetailersEmbed() {
   return (
-    <section id="communities-contact" className="relative overflow-hidden py-20 sm:pt-32">
+    <section id="embed" className="relative overflow-hidden py-20 sm:pt-32">
       <Container className="relative">
         <div className="mx-auto mb-16 max-w-3xl lg:mx-0 lg:max-w-4xl">
           <h2 className="mg-6 text-3xl font-medium tracking-tight sm:text-4xl">
@@ -41,6 +41,7 @@ export function RetailersEmbed() {
                 title="Aftergame event"
                 width="100%"
                 height="540"
+                loading="lazy"
                 frameBorder="0"
               ></iframe>
             </div>

@@ -57,7 +57,7 @@ export default async function Post({ params }: { params: Promise<{ id: string }>
       />
       <section id="blog" aria-label="Blog posts" className="pt-12 pb-20">
         <Container>
-          <div className="sm:px-8 md:px-36 xl:px-48">
+          <div className="sm:px-8 lg:px-36 xl:px-48">
             {postData.image && (
               <Image
                 src={postData.image}

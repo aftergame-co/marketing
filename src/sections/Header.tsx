@@ -7,7 +7,7 @@ import { Container } from '@/components/Container'
 import { Logo } from '@/components/Logo'
 import { NavLinks } from '@/components/NavLinks'
 import clsx from 'clsx'
-import { type ComponentProps, useSyncExternalStore } from 'react'
+import { type ComponentProps } from 'react'
 import { Button } from '@/components/Button'
 import { usePathname } from 'next/navigation'
 
@@ -27,11 +27,6 @@ function ChevronUpIcon(props: ComponentProps<'svg'>) {
   )
 }
 
-function subscribeToScroll(onChange: () => void) {
-  window.addEventListener('scroll', onChange, { passive: true })
-  return () => window.removeEventListener('scroll', onChange)
-}
-
 function MobileNavLink({ children, ...props }: Omit<ComponentProps<typeof Link>, 'as' | 'ref'>) {
   return (
     <PopoverButton
@@ -44,31 +39,26 @@ function MobileNavLink({ children, ...props }: Omit<ComponentProps<typeof Link>,
   )
 }
 
-export function Header({ darkMode }: { darkMode?: boolean }) {
+export function Header() {
   const pathname = usePathname()
-  const scrolled = useSyncExternalStore(
-    subscribeToScroll,
-    () => window.scrollY > 30,
-    () => false,
-  )
 
   return (
     <header
       className={clsx(
-        'fixed top-0 left-0 right-0 z-50 transition-all duration-100',
-        scrolled || pathname.indexOf('/pricing') !== -1 ? 'shadow-lg  bg-white py-4 lg:py-3' : 'py-4 lg:py-5',
+        'fixed top-0 left-0 right-0 z-50 bg-white py-4 shadow-lg lg:py-3',
+        pathname.indexOf('/pricing') === -1 && 'header-clear-at-top',
       )}
     >
       <nav>
         <Container className="relative z-50 flex justify-between">
           <div className="relative z-10 -mt-2.5 -mb-1.5 -ml-2.5 flex items-center gap-16">
             <Link href="/" aria-label="Home">
-              <Logo darkMode={!scrolled && darkMode} className="h-16 w-auto" />
+              <Logo className="h-16 w-auto" />
             </Link>
           </div>
           <div className="flex items-center gap-10">
             <div className="hidden lg:flex lg:gap-10">
-              <NavLinks scrolled={scrolled} darkMode={darkMode} />
+              <NavLinks />
             </div>
             <Popover className="lg:hidden">
               {({ open }) => (

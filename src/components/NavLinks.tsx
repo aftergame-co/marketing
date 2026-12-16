@@ -4,7 +4,6 @@ import { QuestionMarkCircleIcon } from '@heroicons/react/24/outline'
 import Link from 'next/link'
 import { AnimatePresence, motion } from 'motion/react'
 import { Popover, PopoverButton, PopoverPanel, Transition } from '@headlessui/react'
-import clsx from 'clsx'
 
 type MenuItem = {
   name: string
@@ -16,7 +15,7 @@ type NavItem =
   | { name: string; href: string; menu?: undefined }
   | { name: string; href?: undefined; menuWidth?: string; menu: MenuItem[] }
 
-export function NavLinks({ scrolled, darkMode }: { scrolled?: boolean; darkMode?: boolean }) {
+export function NavLinks() {
   const [isShowing, setIsShowing] = useState(false)
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null)
   const navItems: NavItem[] = [
@@ -84,10 +83,7 @@ export function NavLinks({ scrolled, darkMode }: { scrolled?: boolean; darkMode?
 
   return navItems.map((item, index) => {
     const itemProps = {
-      className: clsx(
-        'relative -my-2 -mx-3 rounded-lg text-md',
-        !scrolled && darkMode ? 'text-gray-100 hover:text-gray-300' : 'text-gray-500 hover:text-gray-700',
-      ),
+      className: 'relative -my-2 -mx-3 rounded-lg text-md text-gray-500 hover:text-gray-700',
       onMouseEnter: () => setHoveredIndex(index),
       onMouseLeave: () => setHoveredIndex(null),
     }
@@ -95,7 +91,7 @@ export function NavLinks({ scrolled, darkMode }: { scrolled?: boolean; darkMode?
       <AnimatePresence>
         {hoveredIndex === index && (
           <motion.span
-            className={clsx('absolute inset-0 rounded-lg', !scrolled && darkMode ? 'bg-gray-700' : 'bg-gray-200')}
+            className="absolute inset-0 rounded-lg bg-gray-200"
             layoutId="hoverBackground"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1, transition: { duration: 0.15 } }}

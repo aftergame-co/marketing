@@ -186,7 +186,7 @@ function FeaturesDesktop() {
               <h3 className="mt-6 text-lg font-semibold text-gray-800">
                 <Tab
                   className={clsx(
-                    'text-left not-focus-visible:focus:outline-hidden transition-colors delay-100',
+                    'text-left not-focus-visible:focus:outline-hidden outline-hidden! transition-colors delay-100',
                     featureIndex === selectedIndex ? 'text-black' : 'text-white',
                   )}
                 >

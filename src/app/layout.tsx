@@ -3,6 +3,7 @@ import '@/styles/tailwind.css'
 import '@/styles/global.css'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import { preload } from 'react-dom'
 import Script from 'next/script'
 import { Footer } from '@/sections/Footer'
 import { Header } from '@/sections/Header'
@@ -80,6 +81,9 @@ const structuredData = {
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {
+  // Starts Inter with the stylesheet instead of after it, so text rarely changes font after the first paint
+  preload('/fonts/Inter-roman.var.woff2', { as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' })
+
   return (
     <html className="h-full bg-gray-50 antialiased" lang="en">
       <head>

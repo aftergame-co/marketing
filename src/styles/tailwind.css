@@ -107,6 +107,32 @@
 }
 
 /*
+  The header is see-through at the top of the page and turns white over the first 30px of scroll.
+  The scroll position drives it, so the first paint after a reload is already right. Browsers
+  without scroll timelines run it at 0s and keep its end: the white header.
+*/
+@utility header-clear-at-top {
+  animation: header-at-top linear both;
+  animation-timeline: scroll();
+  animation-range: 0 30px;
+
+  @variant lg {
+    animation-name: header-at-top, header-at-top-padding;
+  }
+}
+@keyframes header-at-top {
+  from {
+    background-color: transparent;
+    box-shadow: none;
+  }
+}
+@keyframes header-at-top-padding {
+  from {
+    padding-block: --spacing(5);
+  }
+}
+
+/*
   For people who ask for less motion, animations jump to their end: the reviews and
   fade-ins show at once, and the marquee and spinners stand still.
 */

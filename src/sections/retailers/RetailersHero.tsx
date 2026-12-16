@@ -177,7 +177,7 @@ export function RetailersHero() {
             </div>
             <div className="absolute top-4 left-1/2 flex translate-x-6 items-center gap-x-2 rounded-2xl border-2 border-gray-100 bg-white p-3 lg:top-0">
               <Image
-                src="/images/communities/andy.jpeg"
+                src="/images/retailers/andy.jpeg"
                 alt=""
                 width={32}
                 height={32}
@@ -189,7 +189,7 @@ export function RetailersHero() {
             </div>
             <div className="absolute top-90 left-1/2 flex translate-x-6 items-center gap-x-2 rounded-2xl border-2 border-gray-100 bg-white p-3 md:top-95 lg:top-90">
               <Image
-                src="/images/communities/josh.jpeg"
+                src="/images/retailers/josh.jpeg"
                 alt=""
                 width={32}
                 height={32}
@@ -202,7 +202,7 @@ export function RetailersHero() {
             </div>
             <div className="absolute top-52 -left-6 flex items-center gap-x-2 rounded-2xl border-2 border-gray-100 bg-white p-3 sm:left-1/2 sm:-translate-x-72">
               <Image
-                src="/images/communities/kelly.jpeg"
+                src="/images/retailers/kelly.jpeg"
                 alt=""
                 width={32}
                 height={32}

@@ -7,6 +7,188 @@
   },
   "releases": [
     {
+      "slug": "v3-7-build-185",
+      "version": "3.7",
+      "build": 185,
+      "date": "2026-12-18",
+      "major": false,
+      "blurb": "Sharing your gaming just got better! Your profile and home feed now show collection updates and the games you and your friends are playing. You can also move an event, planned game or play to another group or event, and chats keep your drafts.",
+      "sections": [
+        {
+          "title": "Home, feed & profiles",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "Your profile now shows all your activity in one place: your posts, the games you've played and added to your collection, and the events you've scheduled and gone to."
+            },
+            {
+              "type": "feature",
+              "text": "Your plays are now shared with your friends in their home feed, just like your posts and events. Choose who each play is shared with when you log it: just the people in the game, their friends, or anyone on Aftergame."
+            },
+            {
+              "type": "feature",
+              "text": "Games you add to your collection are now shared on your profile and in your friends' feeds, where they can add one to their own collection with a tap."
+            },
+            {
+              "type": "feature",
+              "text": "Home now has two tabs: Feed and My activity, which shows everything you've shared. Home remembers which one you were on."
+            },
+            {
+              "type": "improvement",
+              "text": "Groups and events can share the games added to their library in their feed: turn on Game library in the activity filter."
+            },
+            {
+              "type": "improvement",
+              "text": "Long posts and play notes in the feed are now cut at six lines. Tap one to read it all."
+            },
+            {
+              "type": "improvement",
+              "text": "Blocking or unfriending someone now takes what they've shared out of your home feed straight away."
+            },
+            {
+              "type": "improvement",
+              "text": "Setting who can see your plays or events to Private, in Privacy and Visibility, now also keeps them out of your friends' home feeds."
+            },
+            {
+              "type": "fix",
+              "text": "A group's activity filter no longer shows newly scheduled events as on while the feed leaves them out."
+            },
+            {
+              "type": "fix",
+              "text": "\"See more\" no longer shows under text that already fits, and cut text no longer ends partway through a line."
+            }
+          ]
+        },
+        {
+          "title": "Events, games & plays",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "Move a game or event to another event, group or your profile from the Manage menu. You'll see what changes before it moves, and its players are told."
+            },
+            {
+              "type": "feature",
+              "text": "Move a play to another group, event or your profile."
+            },
+            {
+              "type": "feature",
+              "text": "When you plan a game or event, log a play or write a post, you can now put it in an event you're going to, as well as a group."
+            },
+            {
+              "type": "improvement",
+              "text": "Play notes can now be up to 10,000 characters."
+            },
+            {
+              "type": "improvement",
+              "text": "In the When filter's Custom option, you can now pick the From or To date first, and the other date moves along with it."
+            },
+            {
+              "type": "fix",
+              "text": "Cancelling or deleting a game that repeats with its event now offers to do the same in the later events too."
+            },
+            {
+              "type": "fix",
+              "text": "Cancelling just one copy of a repeating game no longer stops it being added to events made later."
+            },
+            {
+              "type": "fix",
+              "text": "Once an event is over, people marked absent no longer count towards how many went, and the app no longer says you went to an event you were marked absent from."
+            },
+            {
+              "type": "fix",
+              "text": "\"Log again\" now posts the new play to the same group or event as the play you copied, when you're still in it."
+            },
+            {
+              "type": "fix",
+              "text": "Copying an event with a description, location notes or a table no longer opens it with the keyboard up."
+            }
+          ]
+        },
+        {
+          "title": "Tickets & competitions",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "Admins can now redraw a winner of a game in Play to Win competitions, with a new winner drawn and notified straight away."
+            },
+            {
+              "type": "improvement",
+              "text": "When an event's tickets are for members of a group, the ticket page now says which group, with a link to it."
+            },
+            {
+              "type": "improvement",
+              "text": "Discount codes now work whatever capitals you type them in."
+            },
+            {
+              "type": "fix",
+              "text": "The discount code box now shows even when no tickets can be seen without a code."
+            },
+            {
+              "type": "fix",
+              "text": "An event's competitions no longer show another competition's winners."
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "changes": [
+            {
+              "type": "feature",
+              "text": "Whatever you're writing in a chat or comment is now kept as a draft until you send it, including its photos and the message you're replying to or editing. Your Chats list shows which chats have a draft."
+            },
+            {
+              "type": "feature",
+              "text": "You can now share a list with just your friends: pick Friends under \"Who can see it?\" when making or editing a list."
+            },
+            {
+              "type": "improvement",
+              "text": "The buttons at the top of an event, group, game, profile or play log now stay in the top bar as you scroll, so they're always in reach."
+            },
+            {
+              "type": "fix",
+              "text": "Closing a screen where you create or edit something no longer asks whether to discard your changes when you haven't made any."
+            },
+            {
+              "type": "fix",
+              "text": "When a change can't be saved because you're offline or Aftergame can't be reached, the app now says so, instead of showing a vague error or acting as if it worked."
+            },
+            {
+              "type": "fix",
+              "text": "Changes you're making to an event, play, group or game copy are no longer lost when its details refresh while you edit."
+            },
+            {
+              "type": "fix",
+              "text": "Mentions like @admins now turn into plain text when you change where a post goes, instead of looking like they'll notify people who aren't there."
+            },
+            {
+              "type": "fix",
+              "text": "List counts and a game's lists now update straight away when you change a copy of it."
+            },
+            {
+              "type": "fix",
+              "text": "Your unread notification count no longer includes notifications that were removed."
+            },
+            {
+              "type": "fix",
+              "text": "On Android, tapping a notification no longer clears all your other notifications."
+            },
+            {
+              "type": "fix",
+              "text": "On Android, tapping a message notification now opens that chat even when Android has closed the app in the background."
+            },
+            {
+              "type": "fix",
+              "text": "On the web app, dark mode now also darkens scrollbars and form fields."
+            },
+            {
+              "type": "fix",
+              "text": "On a wide browser window, sheets no longer run past the bottom of the window."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "v3-6-build-184",
       "version": "3.6",
       "build": 184,

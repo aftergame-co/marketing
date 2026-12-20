@@ -8,13 +8,12 @@
 //   CHANGELOG_PATH=/path/to/changelog.tsx yarn releases:sync
 
 import fs from 'node:fs'
-import os from 'node:os'
 import path from 'node:path'
 import vm from 'node:vm'
-import { execFileSync, spawnSync } from 'node:child_process'
-import { createRequire } from 'node:module'
+import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { format, isValid, parse } from 'date-fns'
+import { API, ModuleKind, ScriptTarget, formatDiagnostics } from 'typescript/sync'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const SOURCE = path.resolve(
@@ -47,32 +46,14 @@ if (!fs.existsSync(SOURCE)) {
   fail(`Can't find ${SOURCE}. Check out the app repo next to marketing, or set CHANGELOG_PATH.`)
 }
 
-// TypeScript 7 has no in-process transpile API, so its tsc emits CommonJS to a temp dir
-const TSC = path.join(path.dirname(createRequire(import.meta.url).resolve('typescript/package.json')), 'bin/tsc')
-
 function transpile(file: string) {
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'releases-sync-'))
-  const { status, stdout, stderr } = spawnSync(
-    process.execPath,
-    [
-      TSC,
-      file,
-      '--outDir',
-      outDir,
-      '--module',
-      'commonjs',
-      '--target',
-      'es2022',
-      '--noCheck',
-      '--ignoreConfig',
-      '--pretty',
-      'false',
-    ],
-    { encoding: 'utf8' },
-  )
-  const outputText = status === 0 ? fs.readFileSync(path.join(outDir, `${path.parse(file).name}.js`), 'utf8') : ''
-  fs.rmSync(outDir, { recursive: true, force: true })
-  if (status !== 0) fail((stdout || stderr).trim().split('\n'))
+  using api = new API()
+  const { outputText, diagnostics = [] } = api.transpileModule(fs.readFileSync(file, 'utf8'), {
+    fileName: file,
+    compilerOptions: { module: ModuleKind.CommonJS, target: ScriptTarget.ES2022 },
+    reportDiagnostics: true,
+  })
+  if (diagnostics.length > 0) fail(formatDiagnostics(diagnostics, api).trim().split('\n'))
   return outputText
 }
 

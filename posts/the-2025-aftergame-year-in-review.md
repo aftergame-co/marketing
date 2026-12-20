@@ -11,7 +11,7 @@ author_title: 'CEO and Co-founder'
 
 ## No longer just an app
 
-Our first major update of the year was to role out a full web version of Aftergame. This was huge effort to rebuild the app from scratch so that we could use the same codebase universally, across all platforms. This means we can now provide an amazing experience on both mobile and web apps and this has unlocked the ability to open access to many areas of the platform without an account. The rebuild also allowed us to launch [embeddable views](https://aftergame.notion.site/organizers#24c176cc981d80aeab0ec3fd4e185848), where you can embed a sleek view of your event schedule or game library into your website with just one line of HTML!
+Our first major update of the year was to role out a full web version of Aftergame. This was huge effort to rebuild the app from scratch so that we could use the same codebase universally, across all platforms. This means we can now provide an amazing experience on both mobile and web apps and this has unlocked the ability to open access to many areas of the platform without an account. The rebuild also allowed us to launch [embeddable views](https://help.aftergame.app/organizers#embed-your-schedule-calendar-tickets-and-game-list), where you can embed a sleek view of your event schedule or game library into your website with just one line of HTML!
 
 ## Building the Aftergame community
 

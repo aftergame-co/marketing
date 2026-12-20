@@ -67,7 +67,7 @@ export function NavLinks() {
         },
         {
           name: 'Help site',
-          href: 'https://aftergame.notion.site/',
+          href: 'https://help.aftergame.app/',
         },
         {
           name: 'Contact',
@@ -171,7 +171,7 @@ export function NavLinks() {
                 </div>
                 {/* <div className="bg-gray-50 p-4">
                   <Link
-                    href="https://aftergame.notion.site/organizers"
+                    href="https://help.aftergame.app/organizers"
                     className="flow-root rounded-md px-3 py-2 transition duration-150 ease-in-out hover:bg-gray-100"
                   >
                     <span className="flex flex-row items-center gap-6">

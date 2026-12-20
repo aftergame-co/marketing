@@ -55,7 +55,7 @@ You can put your game on Tabletop Simulator (TTS) and conduct playtests with any
 
 There are loads of people in your area who would be interested in playtesting a game if they knew how to find someone who was looking to have their game playtested. There are also a lot of people who don’t know that playtesting is a thing they could do but are very excited to get involved when they find out it’s a possibility.
 
-You could [plan a couple of playtests in your area](https://www.notion.so/how-we-support-playtesting-and-demos-b4899f587bef4d69b245eaf8f45c3a77?pvs=21) to find the folks who are outside the inner circles.
+You could [plan a couple of playtests in your area](https://help.aftergame.app/playtesting) to find the folks who are outside the inner circles.
 
 ### 3. Extreme playtesting
 

@@ -144,7 +144,7 @@ export function Footer() {
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
-                  href="https://aftergame.notion.site/"
+                  href="https://help.aftergame.app/"
                 >
                   Help site
                 </Link>
@@ -152,7 +152,7 @@ export function Footer() {
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
-                  href="https://aftergame.notion.site/organizers"
+                  href="https://help.aftergame.app/organizers"
                 >
                   Organizer help
                 </Link>
@@ -160,7 +160,7 @@ export function Footer() {
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
-                  href="https://aftergame.notion.site/media-kit"
+                  href="https://help.aftergame.app/media-kit"
                 >
                   Media kit
                 </Link>
@@ -168,7 +168,7 @@ export function Footer() {
               <li>
                 <Link
                   className="inline-block py-1 pr-1 text-sm text-gray-600 hover:text-gray-900 hover:underline"
-                  href="https://aftergame.notion.site/faq"
+                  href="https://help.aftergame.app/faq"
                 >
                   FAQ
                 </Link>

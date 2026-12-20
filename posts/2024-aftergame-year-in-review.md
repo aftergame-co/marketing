@@ -19,7 +19,7 @@ Over the year, we added support for team-based games, pre-defined and custom rol
 
 ## Events expanded and became self-serve
 
-Until April, all events on Aftergame were manually created by our team. This changed with the ability for anyone to [create events and meetups](https://aftergame.notion.site/create-an-event-eb097129f9034b67ae59d2f8d7ee4848?pvs=4) on Aftergame for free. We quickly added the ability to attach game lists, create recurring events, add ticket information, allow guests to post in events and more!
+Until April, all events on Aftergame were manually created by our team. This changed with the ability for anyone to [create events and meetups](https://help.aftergame.app/create-and-manage-events) on Aftergame for free. We quickly added the ability to attach game lists, create recurring events, add ticket information, allow guests to post in events and more!
 
 ## Aftergame got a premium subscription
 

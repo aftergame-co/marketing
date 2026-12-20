@@ -58,4 +58,4 @@ If you’re looking to elevate your next event and create an exceptional experie
 
 ### **Going further**
 
-If you need a bit of assistance getting started, Aftergame has a robust [**help site**](https://www.notion.so/Aftergame-Help-a6dea7a1b2e64c4c8ee1223f04f63a65?pvs=21) with a whole section dedicated to [**event organizers**](https://www.notion.so/Organiser-Help-58cf5ed4824b4da78fb7afc3d3c908ae?pvs=21) and you can always reach us for inquiries and support by emailing [**hello@aftergame.co**](mailto:hello@aftergame.co).
+If you need a bit of assistance getting started, Aftergame has a robust [**help site**](https://help.aftergame.app/) with a whole section dedicated to [**event organizers**](https://help.aftergame.app/organizers) and you can always reach us for inquiries and support by emailing [**hello@aftergame.co**](mailto:hello@aftergame.co).

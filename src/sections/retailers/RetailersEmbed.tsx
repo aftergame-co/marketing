@@ -69,7 +69,7 @@ export function RetailersEmbed() {
             </p>
             <Link
               className="mb-6 font-semibold text-gg-blue"
-              href="https://aftergame.notion.site/discord-bot"
+              href="https://help.aftergame.app/discord-bot"
               aria-label="App help"
               target="_blank"
             >

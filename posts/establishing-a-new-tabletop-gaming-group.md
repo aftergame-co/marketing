@@ -50,7 +50,7 @@ If you can clearly articulate your group values, you’ll have a much better cha
 
 ### Show people what games to expect
 
-If it’s not part of your top-line mission statement, making sure people know what kinds of games they can expect to encounter in your group is important. Even if you’ve said something like “This group is for experienced players,” showing a photo of some games they can expect to encounter or, better yet, a link to your group’s [Aftergame list](https://www.notion.so/Games-and-Collections-198176cc981d8032bf60eb26c201e202?pvs=21), helps players decide if their definition of “experienced” matches yours.
+If it’s not part of your top-line mission statement, making sure people know what kinds of games they can expect to encounter in your group is important. Even if you’ve said something like “This group is for experienced players,” showing a photo of some games they can expect to encounter or, better yet, a link to your group’s [Aftergame list](https://help.aftergame.app/games-and-collections), helps players decide if their definition of “experienced” matches yours.
 
 I worked in a board game café for seven years and can’t count the number of times people would call themselves experienced board-gamers and then tell me the most complex game they’ve played is Catan. No shade on Catan, but those folks wouldn’t know what they were getting into if they turned up at your Twilight Imperium game.
 
@@ -66,7 +66,7 @@ Sending out invites is a vital step that you can take a little further than just
 
 You can find local community groups, either general groups (like a group for a town or neighborhood) or groups dedicated to tabletop gaming, in which to post about your group. (If the group is a dedicated game group, best practice would be to check with the admins regarding posting about another game group. Much like the above point, there might be some negative feelings if you go ahead without permission, especially if the group is already doing a similar thing.) A lot of people don’t think to look for new groups very often so putting your group in front of them is possibly doing them a favor, as well.
 
-If you’re hosting on Aftergame, you can easily share a link (online) or [QR code](https://www.notion.so/Invites-Friends-and-Guest-Players-198176cc981d80b7aa6ada39a21e0c68?pvs=21) (in person) so people can head straight there and check out your group.
+If you’re hosting on Aftergame, you can easily share a link (online) or [QR code](https://help.aftergame.app/group-overview#share-a-group) (in person) so people can head straight there and check out your group.
 
 ### Host regular events
 
@@ -94,4 +94,4 @@ If your group only has one or two other people to start with, that’s a great o
 
 **[Download Aftergame](https://www.aftergame.co/download) or use [our web app](https://aftergame.app) to start planning today.**
 
-**For more info on using Aftergame to host your group, check out the [help site](https://www.notion.so/Organizer-Help-Site-198176cc981d81a1830aeeac44a72539?pvs=21).**
+**For more info on using Aftergame to host your group, check out the [help site](https://help.aftergame.app/group-admin-guide).**

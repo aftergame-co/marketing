@@ -24,6 +24,6 @@
 
 - [What's new](https://www.aftergame.co/releases): release notes for every version.
 - [Blog](https://www.aftergame.co/blog): guides for running groups, conventions and game nights.
-- [Help](https://aftergame.notion.site/): how to use the app.
+- [Help](https://help.aftergame.app/llms.txt): how to use the app.
 - [About](https://www.aftergame.co/about)
 - [Contact](https://www.aftergame.co/contact): hello@aftergame.co

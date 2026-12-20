@@ -109,4 +109,4 @@ You shouldn’t have to pay through the nose for an inferior product. Join After
 
 ### Going further
 
-If you need a bit of assistance getting started, Aftergame has a robust [help site](https://www.notion.so/Aftergame-Help-a6dea7a1b2e64c4c8ee1223f04f63a65?pvs=21) with a whole section specific to [event organisers](https://www.notion.so/Event-Organiser-Help-58cf5ed4824b4da78fb7afc3d3c908ae?pvs=21) and you can always reach us for inquiries and support by emailing [hello@aftergame.co](mailto:hello@aftergame.co).
+If you need a bit of assistance getting started, Aftergame has a robust [help site](https://help.aftergame.app/) with a whole section specific to [event organisers](https://help.aftergame.app/organizers) and you can always reach us for inquiries and support by emailing [hello@aftergame.co](mailto:hello@aftergame.co).

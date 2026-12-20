@@ -19,7 +19,7 @@ author_title: 'CEO and Co-founder'
 
 ## Run your whole event on Aftergame
 
-In May we launched our own [ticketing platform](/releases/v2-19-build-157), allowing anyone to sell tickets or badges directly through Aftergame. Along the way it picked up waitlists, private tickets with access codes, [refund requests and refund policies](/releases/v3-3-build-174) handled right in the app, a sales screen, the choice of who pays the processing fees, and embedding tickets on your own website. As of December, you can [build your own registration forms](/releases/v3-6-build-184) to ask attendees questions when they get their tickets, and anyone can buy tickets **without needing an Aftergame account!** Our [ticketing guide](https://aftergame.notion.site/ticketing) shows you how to sell yours.
+In May we launched our own [ticketing platform](/releases/v2-19-build-157), allowing anyone to sell tickets or badges directly through Aftergame. Along the way it picked up waitlists, private tickets with access codes, [refund requests and refund policies](/releases/v3-3-build-174) handled right in the app, a sales screen, the choice of who pays the processing fees, and embedding tickets on your own website. As of December, you can [build your own registration forms](/releases/v3-6-build-184) to ask attendees questions when they get their tickets, and anyone can buy tickets **without needing an Aftergame account!** Our [ticketing guide](https://help.aftergame.app/ticketing) shows you how to sell yours.
 
 Selling tickets is only half the job, so we built the rest of the front desk too. Hosts can [check attendees in](/releases/v2-15-build-134) by scanning their QR code, give volunteers access to check-in and the game library, and run a full [lending library](/releases/v2-18-build-152) with QR checkout and overdue reminders. Events can open [game submissions](/releases/v2-19-build-157) so game runners can pitch sessions for approval, and every event can [export](/releases/v3-2-build-172) its attendees, schedule and lending history whenever it needs to.
 
@@ -28,9 +28,9 @@ Selling tickets is only half the job, so we built the rest of the front desk too
 
 ## Built for the big weekends
 
-Large events got a [venue of their own](/releases/v2-20-build-161). Hosts can add rooms with floor plans, place tables on the map, set capacities, and stop two games from booking the same table at the same time. Attendees see exactly which room and table a game is at, with the map a tap away. Our [venue guide](https://aftergame.notion.site/Venue-Management-Help-144176cc981d827a95f801aa6132b1a0) walks you through setting one up. Planned games can have [co-hosts and banner images](/releases/v2-17-build-143), and as many Teachers, Game Masters, Judges and Storytellers as they need, who can claim a seat and play too.
+Large events got a [venue of their own](/releases/v2-20-build-161). Hosts can add rooms with floor plans, place tables on the map, set capacities, and stop two games from booking the same table at the same time. Attendees see exactly which room and table a game is at, with the map a tap away. Our [venue guide](https://help.aftergame.app/venue-management) walks you through setting one up. Planned games can have [co-hosts and banner images](/releases/v2-17-build-143), and as many Teachers, Game Masters, Judges and Storytellers as they need, who can claim a seat and play too.
 
-Play to Win keeps growing as well. Attendees enter straight from the app with a [built-in QR scanner](/releases/v2-18-build-152), and in December hosts got the tools to [create their own competitions](/releases/v3-6-build-184) and build their own entry forms. **13k Play to Win entries** were made this year! Here’s [how Play to Win works](https://aftergame.notion.site/Here-s-how-a-Play-to-win-competition-works-on-Aftergame-216176cc981d806284c5ec201e97e100) if you’d like to run one at your event.
+Play to Win keeps growing as well. Attendees enter straight from the app with a [built-in QR scanner](/releases/v2-18-build-152), and in December hosts got the tools to [create their own competitions](/releases/v3-6-build-184) and build their own entry forms. **13k Play to Win entries** were made this year! Here’s [how Play to Win works](https://help.aftergame.app/competitions) if you’d like to run one at your event.
 
 ![Two of the Aftergame team in front of the Play Con 2026 sponsors wall](/images/posts/2026-12-17-play-con.jpg)
 
@@ -84,7 +84,7 @@ Bringing your gaming history with you is easier than ever. [BG Stats import](/re
 
 ## Aftergame in your Discord server
 
-This year we also launched the [Aftergame Discord bot](https://aftergame.notion.site/discord-bot), bringing your games and events to the place many communities already hang out. Plan an in-person or online game with /plan, even with a time like “tomorrow at 3pm”, and shout out upcoming events with /shoutout. Members can claim a seat or get tickets right from the card, and cards update live as seats fill up. Everything syncs to Aftergame, so games planned in Discord show up in your group and events, and on your website too.
+This year we also launched the [Aftergame Discord bot](https://help.aftergame.app/discord-bot), bringing your games and events to the place many communities already hang out. Plan an in-person or online game with /plan, even with a time like “tomorrow at 3pm”, and shout out upcoming events with /shoutout. Members can claim a seat or get tickets right from the card, and cards update live as seats fill up. Everything syncs to Aftergame, so games planned in Discord show up in your group and events, and on your website too.
 
 ## The year in games
 
